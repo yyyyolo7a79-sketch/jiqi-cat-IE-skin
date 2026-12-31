@@ -11,9 +11,9 @@
 | 搜狗拼音 | 1.2 | [搜狗版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) | [搜狗教程](sogou/使用教程.txt) |
 | QQ 拼音 | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) | [QQ 教程](qq/使用教程.txt) |
 | 水杉输入法 | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](msime/downloads/jiqi-cat-v1.3.1-windows.zip?raw=1) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
-| 微软拼音 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [纯色肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
-| 微信输入法 | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | 外挂悬浮程序 | [微信版教程](wetype/使用教程.txt) |
-| 小狼毫 | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | 定制 TSF 组件 | [小狼毫教程](weasel/使用说明.txt) |
+| 微软拼音 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
+| 微信输入法 | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) | [微信版教程](wetype/使用教程.txt) |
+| 小狼毫 | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [试用程序](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 源码](weasel/src/) | [小狼毫教程](weasel/使用说明.txt) |
 | Fcitx5 (Linux) | 1.0 | [皮肤与补丁目录](fcitx5/) | [Fcitx5 皮肤目录](fcitx5/theme/jiqi-cat) | [Fcitx5 说明与教程](fcitx5/README.md) |
 
 搜狗拼音和 QQ 拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
@@ -24,11 +24,11 @@
 
 仓库按输入法分目录整理：
 
-- [`sogou/`](sogou/)：Windows 搜狗拼音皮肤（`.ssf`）、使用教程与预览图
-- [`qq/`](qq/)：Windows QQ 拼音皮肤（`.qpys`）、使用教程与预览图
-- [`microsoft-pinyin/`](microsoft-pinyin/) 包含微软拼音版的使用说明、纯色背景和预览图，程序随 ZIP 发布。
-- [`weasel/`](weasel/) 包含小狼毫版预览、安装和构建说明。
-- [`wetype/`](wetype/) 包含微信输入法版的使用说明和动画预览，程序随 ZIP 发布。
+- [`sogou/`](sogou/)：Windows 搜狗拼音皮肤（`.ssf`）、使用教程、预览图与生成脚本（`src/`）
+- [`qq/`](qq/)：Windows QQ 拼音皮肤（`.qpys`）、使用教程、预览图与生成脚本/素材（`src/`）
+- [`microsoft-pinyin/`](microsoft-pinyin/)：Windows 微软拼音外挂程序（`StarCat.exe`）、完整 C# 源码（`src/`）、纯色背景、使用教程与预览图
+- [`weasel/`](weasel/)：Windows 小狼毫原生动画版 GPL v3 组件源码（`src/`）、安装/还原脚本（`scripts/`）、候选窗试用程序（`星眠小狼毫试用.exe`）、说明与预览图
+- [`wetype/`](wetype/)：Windows 微信输入法外挂程序（`StarCatWeType.exe`）、完整 C# 源码（`src/`）、使用教程与动画预览
 - [`msime/`](msime/)：Windows 水杉输入法移植版（0.9.0 双款包、旧版合一包、皮肤源码、说明与预览图）
 - [`fcitx5/`](fcitx5/)：Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、静态免编译皮肤、60fps 动态 `classicui` 补丁及可复用高清 APNG 素材）
 
@@ -110,5 +110,5 @@
 感谢所有为本项目提供制作、移植与支持的贡献者：
 
 - [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤、小狼毫定制版及微软拼音、微信输入法动态装饰）
-- [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)）
-- [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、60fps 动态 `classicui` 补丁与可复用高清 APNG 素材）
+- [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)、[#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
+- [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、60fps 动态 `classicui` 补丁与可复用高清 APNG 素材，[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）

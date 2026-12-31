@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<SKIN name="tencent skin tools">
+    <CONTROL class="UniteDialog">
+        <CTRL_PROPE>
+            <MEMBER name="Name">
+                <ATTRIBUTE name="name" value="同窗口的主窗体" />
+            </MEMBER>
+            <MEMBER name="PageBtnRefer">
+                <ATTRIBUTE name="refer" value="0" />
+            </MEMBER>
+            <MEMBER name="FixPageButtonPositon">
+                <ATTRIBUTE name="fix" value="0" />
+            </MEMBER>
+            <MEMBER name="FixHelpButtonPositon">
+                <ATTRIBUTE name="fix" value="" />
+            </MEMBER>
+            <MEMBER name="CompOffset">
+                <ATTRIBUTE name="x" value="-3" />
+                <ATTRIBUTE name="y" value="-3" />
+            </MEMBER>
+            <MEMBER name="TextOutMargin">
+                <ATTRIBUTE name="left" value="115" />
+                <ATTRIBUTE name="top" value="46" />
+                <ATTRIBUTE name="right" value="88" />
+                <ATTRIBUTE name="bottom" value="46" />
+            </MEMBER>
+            <MEMBER name="CompFont">
+                <ATTRIBUTE name="chfont_name" value="Microsoft YaHei" />
+                <ATTRIBUTE name="chfont_size" value="12" />
+                <ATTRIBUTE name="chfont_bold" value="0" />
+                <ATTRIBUTE name="enfont_name" value="Microsoft YaHei" />
+                <ATTRIBUTE name="enfont_size" value="12" />
+                <ATTRIBUTE name="enfont_bold" value="0" />
+                <ATTRIBUTE name="chinese_color" value="0x542843" />
+                <ATTRIBUTE name="english_color" value="0x542843" />
+            </MEMBER>
+            <MEMBER name="CandFont">
+                <ATTRIBUTE name="chfont_name" value="Microsoft YaHei" />
+                <ATTRIBUTE name="chfont_size" value="12" />
+                <ATTRIBUTE name="chfont_bold" value="0" />
+                <ATTRIBUTE name="enfont_name" value="Microsoft YaHei" />
+                <ATTRIBUTE name="enfont_size" value="12" />
+                <ATTRIBUTE name="enfont_bold" value="0" />
+                <ATTRIBUTE name="normal_color" value="0x804155" />
+                <ATTRIBUTE name="hot_color" value="0x7938ad" />
+            </MEMBER>
+            <MEMBER name="Cursor">
+                <ATTRIBUTE name="color" value="0x7938ad" />
+                <ATTRIBUTE name="weight" value="1" />
+            </MEMBER>
+            <MEMBER name="DividerLine">
+                <ATTRIBUTE name="left" value="115" />
+                <ATTRIBUTE name="top" value="5" />
+                <ATTRIBUTE name="right" value="59" />
+                <ATTRIBUTE name="bottom" value="5" />
+            </MEMBER>
+            <MEMBER name="Colorize">
+                <ATTRIBUTE name="colorize" value="0" />
+            </MEMBER>
+            <MEMBER name="Stretch">
+                <ATTRIBUTE name="mode" value="0" />
+                <ATTRIBUTE name="left" value="154" />
+                <ATTRIBUTE name="top" value="142" />
+                <ATTRIBUTE name="right" value="83" />
+                <ATTRIBUTE name="bottom" value="1" />
+            </MEMBER>
+            <MEMBER name="PY_DIALOG_BKGROUND">
+                <ATTRIBUTE name="PYCS_NORMAL" value="横.png" />
+            </MEMBER>
+        </CTRL_PROPE>
+        <CTRL_CHILD>
+            <CONTROL class="ImageBox">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="同窗口的分割线" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="115" />
+                        <ATTRIBUTE name="y" value="68" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="246" />
+                        <ATTRIBUTE name="h" value="1" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_IMAGEBOX_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="分割线.png" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="同窗口的向前翻页按钮" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="6" />
+                        <ATTRIBUTE name="x" value="82" />
+                        <ATTRIBUTE name="y" value="50" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="10" />
+                        <ATTRIBUTE name="h" value="14" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="4前.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="同窗口的向后翻页按钮" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="6" />
+                        <ATTRIBUTE name="x" value="70" />
+                        <ATTRIBUTE name="y" value="50" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="10" />
+                        <ATTRIBUTE name="h" value="14" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="4后.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+        </CTRL_CHILD>
+    </CONTROL>
+</SKIN>

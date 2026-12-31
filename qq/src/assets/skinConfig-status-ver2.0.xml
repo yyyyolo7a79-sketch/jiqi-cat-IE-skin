@@ -1,0 +1,623 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<SKIN name="tencent skin tools">
+    <CONTROL class="StatusDialog">
+        <CTRL_PROPE>
+            <MEMBER name="Name">
+                <ATTRIBUTE name="name" value="输入法状态栏" />
+            </MEMBER>
+            <MEMBER name="Size">
+                <ATTRIBUTE name="w" value="240" />
+                <ATTRIBUTE name="h" value="56" />
+            </MEMBER>
+            <MEMBER name="Colorize">
+                <ATTRIBUTE name="colorize" value="0" />
+            </MEMBER>
+            <MEMBER name="Stretch">
+                <ATTRIBUTE name="mode" value="0" />
+                <ATTRIBUTE name="left" value="0" />
+                <ATTRIBUTE name="top" value="0" />
+                <ATTRIBUTE name="right" value="0" />
+                <ATTRIBUTE name="bottom" value="0" />
+            </MEMBER>
+            <MEMBER name="PY_DIALOG_BKGROUND">
+                <ATTRIBUTE name="PYCS_NORMAL" value="状态.png" />
+            </MEMBER>
+        </CTRL_PROPE>
+        <CTRL_CHILD>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="中文按钮" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="71" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="中文按钮.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="英文按钮" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="71" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="英文按钮.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="大写锁定按钮" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="71" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="大写锁定按钮.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="全角" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="98" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="全角.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="半角" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="98" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="半角.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="中文标点" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="125" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="中文标点.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="英文标点" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="125" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="英文标点.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="软件盘" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="152" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="软件盘.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="未邦定QQ帐号" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="179" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="未邦定QQ帐号.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="QQ帐号绑定成功" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="179" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="QQ帐号绑定成功.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+            <CONTROL class="Button">
+                <CTRL_PROPE>
+                    <MEMBER name="Name">
+                        <ATTRIBUTE name="name" value="属性设置" />
+                    </MEMBER>
+                    <MEMBER name="Location">
+                        <ATTRIBUTE name="Align" value="0" />
+                        <ATTRIBUTE name="x" value="206" />
+                        <ATTRIBUTE name="y" value="16" />
+                    </MEMBER>
+                    <MEMBER name="Size">
+                        <ATTRIBUTE name="w" value="24" />
+                        <ATTRIBUTE name="h" value="24" />
+                    </MEMBER>
+                    <MEMBER name="VisibleGroup">
+                        <ATTRIBUTE name="visiblegroup" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Tips">
+                        <ATTRIBUTE name="tips" value="" />
+                    </MEMBER>
+                    <MEMBER name="ButtonCMD">
+                        <ATTRIBUTE name="buttoncmd" value="0" />
+                    </MEMBER>
+                    <MEMBER name="TextOutMargin">
+                        <ATTRIBUTE name="left" value="3" />
+                        <ATTRIBUTE name="top" value="3" />
+                        <ATTRIBUTE name="right" value="3" />
+                        <ATTRIBUTE name="bottom" value="3" />
+                    </MEMBER>
+                    <MEMBER name="Colorize">
+                        <ATTRIBUTE name="colorize" value="0" />
+                    </MEMBER>
+                    <MEMBER name="Stretch">
+                        <ATTRIBUTE name="mode" value="0" />
+                        <ATTRIBUTE name="left" value="0" />
+                        <ATTRIBUTE name="top" value="0" />
+                        <ATTRIBUTE name="right" value="0" />
+                        <ATTRIBUTE name="bottom" value="0" />
+                    </MEMBER>
+                    <MEMBER name="PY_BTN_BKGROUND">
+                        <ATTRIBUTE name="PYCS_NORMAL" value="" />
+                        <ATTRIBUTE name="PYCS_MOUSEOVER" value="" />
+                        <ATTRIBUTE name="PYCS_PRESSED" value="" />
+                        <ATTRIBUTE name="PYCS_DISABLE" value="" />
+                        <ATTRIBUTE name="PYCS_UNDIFINE" value="属性设置.png" />
+                    </MEMBER>
+                    <MEMBER name="EventScript">
+                        <ATTRIBUTE name="PCE_INIT" value="" />
+                        <ATTRIBUTE name="PCE_BN_CLICKED" value="" />
+                        <ATTRIBUTE name="PCE_MOUSEMOVE" value="" />
+                    </MEMBER>
+                </CTRL_PROPE>
+                <CTRL_CHILD />
+            </CONTROL>
+        </CTRL_CHILD>
+    </CONTROL>
+</SKIN>
