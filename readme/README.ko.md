@@ -45,7 +45,7 @@
 | Microsoft 병음 | Windows | 0.12 | [MS Pinyin ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [배경](../microsoft-pinyin/星眠肚皮.jpg) · [소스](../microsoft-pinyin/src/) | [설명서 (중)](../microsoft-pinyin/使用教程.txt) |
 | WeType (위챗 입력기) | Windows | 0.7 | [WeType ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [소스](../wetype/src/) | [설명서 (중)](../wetype/使用教程.txt) |
 | 소랑호 (Rime Weasel) | Windows | 1.0 | [Weasel ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [체험 앱](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 소스](../weasel/src/) | [설명서 (중)](../weasel/使用说明.txt) |
-| Fcitx5 | Linux | 1.0 | [테마·패치 폴더](../fcitx5/) | [Fcitx5 테마](../fcitx5/theme/jiqi-cat) | [Fcitx5 가이드](../fcitx5/README.md) |
+| Fcitx5 | Linux | 1.0 | [Fcitx5 tar.gz](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.tar.gz) / [ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.zip) | [Fcitx5 테마](../fcitx5/theme/jiqi-cat) · [패치](../fcitx5/patch/) | [Fcitx5 가이드](../fcitx5/README.md) |
 
 ## 📂 디렉터리 구조
 

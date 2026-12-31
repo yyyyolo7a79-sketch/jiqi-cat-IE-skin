@@ -45,7 +45,7 @@
 | Microsoft Pinyin | Windows | 0.12 | [MS Pinyin ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [背景画像](../microsoft-pinyin/星眠肚皮.jpg) · [ソース](../microsoft-pinyin/src/) | [手順書 (中)](../microsoft-pinyin/使用教程.txt) |
 | WeType (微信入力法) | Windows | 0.7 | [WeType ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [ソース](../wetype/src/) | [手順書 (中)](../wetype/使用教程.txt) |
 | 小狼毫 (Rime Weasel) | Windows | 1.0 | [Weasel ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [試用アプリ](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF ソース](../weasel/src/) | [手順書 (中)](../weasel/使用说明.txt) |
-| Fcitx5 | Linux | 1.0 | [テーマ・パッチ一式](../fcitx5/) | [Fcitx5 テーマ](../fcitx5/theme/jiqi-cat) | [Fcitx5 ガイド](../fcitx5/README.md) |
+| Fcitx5 | Linux | 1.0 | [Fcitx5 tar.gz](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.tar.gz) / [ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.zip) | [Fcitx5 テーマ](../fcitx5/theme/jiqi-cat) · [パッチ](../fcitx5/patch/) | [Fcitx5 ガイド](../fcitx5/README.md) |
 
 ## 📂 ディレクトリ構成
 

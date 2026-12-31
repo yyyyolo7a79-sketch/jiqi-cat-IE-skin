@@ -47,7 +47,7 @@
 | 微軟拼音 | Windows | 0.12 | [微軟拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](../microsoft-pinyin/星眠肚皮.jpg) · [原始碼](../microsoft-pinyin/src/) | [微軟拼音教學](../microsoft-pinyin/使用教程.txt) |
 | 微信輸入法 | Windows | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [原始碼](../wetype/src/) | [微信版教學](../wetype/使用教程.txt) |
 | 小狼毫 | Windows | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [試用程式](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 原始碼](../weasel/src/) | [小狼毫教學](../weasel/使用说明.txt) |
-| Fcitx5 | Linux | 1.0 | [皮膚與修補目錄](../fcitx5/) | [Fcitx5 皮膚目錄](../fcitx5/theme/jiqi-cat) | [Fcitx5 說明與教學](../fcitx5/README.md) |
+| Fcitx5 | Linux | 1.0 | [Fcitx5 tar.gz](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.tar.gz) / [ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.zip) | [Fcitx5 皮膚目錄](../fcitx5/theme/jiqi-cat) · [修補程式](../fcitx5/patch/) | [Fcitx5 說明與教學](../fcitx5/README.md) |
 
 搜狗拼音與 QQ 拼音下載 ZIP 後請先解壓縮，雙擊對應皮膚檔即可依提示啟用；水杉輸入法請解壓後將皮膚資料夾複製至外部皮膚目錄，詳見[水杉安裝說明](../msime/README.md)。開啟記事本並切換至中文輸入，鍵入 `jiqi`（先別按空白鍵）即可查看候選框效果。
 
