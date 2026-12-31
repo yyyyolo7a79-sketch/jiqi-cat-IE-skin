@@ -1,0 +1,473 @@
+diff --git a/src/ui/classic/inputwindow.cpp b/src/ui/classic/inputwindow.cpp
+index 9d5e3d7..fd2d2c7 100644
+--- a/src/ui/classic/inputwindow.cpp
++++ b/src/ui/classic/inputwindow.cpp
+@@ -6,8 +6,10 @@
+  */
+ #include "inputwindow.h"
+ #include <algorithm>
++#include <chrono>
+ #include <cmath>
+ #include <cstddef>
++#include <cstdlib>
+ #include <cstdint>
+ #include <functional>
+ #include <initializer_list>
+@@ -521,13 +523,279 @@ std::pair<unsigned int, unsigned int> InputWindow::sizeHint() {
+     return {width, height};
+ }
+ 
++namespace {
++
++void jiqiRoundedRectPath(cairo_t *cr, double x, double y, double w, double h,
++                         double r) {
++    constexpr double kPi = 3.14159265358979323846;
++    r = std::min({r, w * 0.5, h * 0.5});
++    cairo_new_sub_path(cr);
++    cairo_arc(cr, x + w - r, y + r, r, -kPi * 0.5, 0.0);
++    cairo_arc(cr, x + w - r, y + h - r, r, 0.0, kPi * 0.5);
++    cairo_arc(cr, x + r, y + h - r, r, kPi * 0.5, kPi);
++    cairo_arc(cr, x + r, y + r, r, kPi, kPi * 1.5);
++    cairo_close_path(cr);
++}
++
++struct JiqiCatAssets {
++    cairo_surface_t *headSheet = nullptr;
++    cairo_surface_t *tailSheet = nullptr;
++    int frameCount = 32;
++    int gridCols = 32;
++    int gridRows = 1;
++    double headFrameW = 160.0;
++    double headFrameH = 144.0;
++    double tailFrameW = 54.0;
++    double tailFrameH = 144.0;
++    double frameDurationSec = 0.080;
++    bool attempted = false;
++
++    void ensureLoaded() {
++        if (attempted) {
++            return;
++        }
++        attempted = true;
++        const char *xdgData = std::getenv("XDG_DATA_HOME");
++        const char *home = std::getenv("HOME");
++        std::string base;
++        if (xdgData && *xdgData) {
++            base = std::string(xdgData) + "/fcitx5/themes/jiqi-cat/";
++        } else if (home && *home) {
++            base = std::string(home) + "/.local/share/fcitx5/themes/jiqi-cat/";
++        } else {
++            return;
++        }
++        auto loadPng = [](const std::string &path) -> cairo_surface_t * {
++            cairo_surface_t *s = cairo_image_surface_create_from_png(path.c_str());
++            if (!s || cairo_surface_status(s) != CAIRO_STATUS_SUCCESS) {
++                if (s) {
++                    cairo_surface_destroy(s);
++                }
++                return nullptr;
++            }
++            return s;
++        };
++        headSheet = loadPng(base + "head_sheet_60.png");
++        tailSheet = loadPng(base + "tail_sheet_60.png");
++        if (headSheet && tailSheet) {
++            frameCount = 160;
++            gridCols = 16;
++            gridRows = 10;
++            frameDurationSec = 0.016; // ~60fps, 2.56s loop
++        } else {
++            if (headSheet) {
++                cairo_surface_destroy(headSheet);
++                headSheet = nullptr;
++            }
++            if (tailSheet) {
++                cairo_surface_destroy(tailSheet);
++                tailSheet = nullptr;
++            }
++            headSheet = loadPng(base + "head_sheet.png");
++            tailSheet = loadPng(base + "tail_sheet.png");
++            frameCount = 32;
++            gridCols = 32;
++            gridRows = 1;
++            frameDurationSec = 0.080;
++        }
++        if (headSheet) {
++            headFrameW = static_cast<double>(cairo_image_surface_get_width(headSheet)) / gridCols;
++            headFrameH = static_cast<double>(cairo_image_surface_get_height(headSheet)) / gridRows;
++        }
++        if (tailSheet) {
++            tailFrameW = static_cast<double>(cairo_image_surface_get_width(tailSheet)) / gridCols;
++            tailFrameH = static_cast<double>(cairo_image_surface_get_height(tailSheet)) / gridRows;
++        }
++    }
++};
++
++void jiqiDrawSubImage(cairo_t *cr, cairo_surface_t *surf, double sx, double sy,
++                      double sw, double sh, double dx, double dy, double dw,
++                      double dh) {
++    if (!surf || sw <= 0.0 || sh <= 0.0 || dw <= 0.0 || dh <= 0.0) {
++        return;
++    }
++    cairo_surface_t *sub =
++        cairo_surface_create_for_rectangle(surf, sx, sy, sw, sh);
++    cairo_save(cr);
++    cairo_rectangle(cr, dx, dy, dw, dh);
++    cairo_clip(cr);
++    cairo_translate(cr, dx, dy);
++    cairo_scale(cr, dw / sw, dh / sh);
++    cairo_set_source_surface(cr, sub, 0.0, 0.0);
++    cairo_pattern_t *pat = cairo_get_source(cr);
++    cairo_pattern_set_filter(pat, CAIRO_FILTER_BEST);
++    cairo_pattern_set_extend(pat, CAIRO_EXTEND_NONE);
++    cairo_paint(cr);
++    cairo_restore(cr);
++    cairo_surface_destroy(sub);
++}
++
++void drawCatCornerStar(cairo_t *cr, double cx, double cy, double r) {
++    const double c = r * 0.16;
++    cairo_save(cr);
++    cairo_new_path(cr);
++    cairo_move_to(cr, cx, cy - r);
++    cairo_curve_to(cr, cx + c, cy - c, cx + c, cy - c, cx + r, cy);
++    cairo_curve_to(cr, cx + c, cy + c, cx + c, cy + c, cx, cy + r);
++    cairo_curve_to(cr, cx - c, cy + c, cx - c, cy + c, cx - r, cy);
++    cairo_curve_to(cr, cx - c, cy - c, cx - c, cy - c, cx, cy - r);
++    cairo_close_path(cr);
++
++    cairo_pattern_t *grad =
++        cairo_pattern_create_linear(cx - r, cy - r, cx + r, cy + r);
++    cairo_pattern_add_color_stop_rgba(grad, 0.0, 1.0, 0.99, 0.94, 1.0);
++    cairo_pattern_add_color_stop_rgba(grad, 0.48, 1.0, 0.94, 0.66, 1.0);
++    cairo_pattern_add_color_stop_rgba(grad, 1.0, 0.96, 0.78, 0.95, 1.0);
++    cairo_set_source(cr, grad);
++    cairo_fill_preserve(cr);
++    cairo_pattern_destroy(grad);
++
++    cairo_set_source_rgba(cr, 0x2A / 255.0, 0x16 / 255.0, 0x3D / 255.0, 0.96);
++    cairo_set_line_width(cr, std::max(0.85, r * 0.11));
++    cairo_set_line_join(cr, CAIRO_LINE_JOIN_MITER);
++    cairo_stroke(cr);
++    cairo_restore(cr);
++}
++
++void drawSeamlessCatBelly(cairo_t *cr, double bx, double by, double bw,
++                          double bh, double sec) {
++    constexpr double kPi = 3.14159265358979323846;
++    const double r = std::min({12.0, bw * 0.45, bh * 0.45});
++    cairo_save(cr);
++
++    jiqiRoundedRectPath(cr, bx + 1.0, by + 1.0, bw - 2.0, bh - 2.0, r);
++    cairo_set_source_rgba(cr, 1.0, 0xF4 / 255.0, 0xF5 / 255.0, 1.0);
++    cairo_fill(cr);
++
++    jiqiRoundedRectPath(cr, bx + 3.8, by + 3.8, bw - 7.6, bh - 7.6,
++                        std::max(2.0, r - 2.8));
++    cairo_set_source_rgba(cr, 1.0, 0xEA / 255.0, 0xA8 / 255.0, 0.92);
++    cairo_set_line_width(cr, 1.4);
++    cairo_stroke(cr);
++
++    jiqiRoundedRectPath(cr, bx + 2.3, by + 2.3, bw - 4.6, bh - 4.6,
++                        std::max(2.0, r - 1.3));
++    cairo_set_source_rgba(cr, 0xA9 / 255.0, 0x8A / 255.0, 0xE0 / 255.0, 0.96);
++    cairo_set_line_width(cr, 2.2);
++    cairo_stroke(cr);
++
++    jiqiRoundedRectPath(cr, bx + 0.9, by + 0.9, bw - 1.8, bh - 1.8, r);
++    cairo_set_source_rgba(cr, 0x26 / 255.0, 0x14 / 255.0, 0x36 / 255.0, 0.98);
++    cairo_set_line_width(cr, 1.7);
++    cairo_stroke(cr);
++
++    if (bw >= 70.0 && bh >= 40.0) {
++        cairo_set_source_rgba(cr, 1.0, 0xF4 / 255.0, 0xB8 / 255.0, 0.96);
++        auto drawDot = [&](double dx, double dy, double dr) {
++            cairo_arc(cr, dx, dy, dr, 0.0, 2.0 * kPi);
++            cairo_fill(cr);
++        };
++        drawDot(bx + 11.5, by + 2.6, 2.1);
++        drawDot(bx + 18.0, by + 2.6, 2.4);
++        drawDot(bx + 24.5, by + 2.6, 1.8);
++        drawDot(bx + 11.5, by + bh - 2.6, 2.1);
++        drawDot(bx + 18.0, by + bh - 2.6, 2.4);
++        drawDot(bx + 24.5, by + bh - 2.6, 1.8);
++        drawDot(bx + bw - 15.5, by + 2.6, 1.8);
++        drawDot(bx + bw - 21.0, by + 2.6, 1.3);
++        drawDot(bx + bw - 15.5, by + bh - 2.6, 1.8);
++        drawDot(bx + bw - 21.0, by + bh - 2.6, 1.3);
++
++        const double ph = (2.0 * kPi * sec) / 2.56;
++        const double sA = 0.68 + 0.42 * (0.5 + 0.5 * std::sin(ph));
++        const double sB = 0.68 + 0.42 * (0.5 + 0.5 * std::sin(ph + kPi));
++        drawCatCornerStar(cr, bx + 2.2, by + 2.4, 8.2 * sA);
++        drawCatCornerStar(cr, bx + bw - 2.2, by + 2.4, 9.0 * sB);
++        drawCatCornerStar(cr, bx + 2.2, by + bh - 2.4, 8.6 * sB);
++        drawCatCornerStar(cr, bx + bw - 2.2, by + bh - 2.4, 8.4 * sA);
++    }
++
++    cairo_restore(cr);
++}
++
++void paintJiqiCatAnimatedBackground(cairo_t *cr, double width, double height,
++                                    bool drawDivider, double dividerY) {
++    static JiqiCatAssets assets;
++    assets.ensureLoaded();
++    if (!assets.headSheet || !assets.tailSheet) {
++        return;
++    }
++
++    using Clock = std::chrono::steady_clock;
++    static const auto kStart = Clock::now();
++    const double sec =
++        std::chrono::duration<double>(Clock::now() - kStart).count();
++    const int frame =
++        static_cast<int>(sec / assets.frameDurationSec) % assets.frameCount;
++    const int fCol = frame % assets.gridCols;
++    const int fRow = frame / assets.gridCols;
++
++    constexpr double kLeftOver = 94.0;
++    constexpr double kRightOver = 35.0;
++    constexpr double kTopOver = 28.0;
++    constexpr double kBotOver = 28.0;
++
++    const double bx = kLeftOver;
++    const double by = kTopOver;
++    const double bw = std::max(44.0, width - kLeftOver - kRightOver);
++    const double bh = std::max(32.0, height - kTopOver - kBotOver);
++
++    const double s = std::min(0.90, height / 144.0);
++    const double headW = 160.0 * s;
++    const double headH = 144.0 * s;
++    const double tailW = 54.0 * s;
++    const double tailH = 144.0 * s;
++
++    const double hx = bx - 104.0 * s;
++    const double hy = (height - headH) * 0.5;
++    const double tx = (bx + bw) - 15.0 * s;
++    const double ty = (height - tailH) * 0.5;
++
++    jiqiDrawSubImage(cr, assets.headSheet, fCol * assets.headFrameW,
++                     fRow * assets.headFrameH, assets.headFrameW,
++                     assets.headFrameH, hx, hy, headW, headH);
++
++    jiqiDrawSubImage(cr, assets.tailSheet, fCol * assets.tailFrameW,
++                     fRow * assets.tailFrameH, assets.tailFrameW,
++                     assets.tailFrameH, tx, ty, tailW, tailH);
++
++    drawSeamlessCatBelly(cr, bx, by, bw, bh, sec);
++
++    if (drawDivider && dividerY > by + 6.0 && dividerY < by + bh - 6.0) {
++        cairo_save(cr);
++        cairo_set_source_rgba(cr, 0xE0 / 255.0, 0xCC / 255.0, 0xE6 / 255.0, 0.95);
++        cairo_set_line_width(cr, 1.0);
++        cairo_move_to(cr, bx + 14.0, std::floor(dividerY) + 0.5);
++        cairo_line_to(cr, bx + bw - 14.0, std::floor(dividerY) + 0.5);
++        cairo_stroke(cr);
++        cairo_restore(cr);
++    }
++}
++
++} // namespace
++
+ void InputWindow::paint(cairo_t *cr, double width, double height) {
+     auto &theme = parent_->theme();
+     cairo_set_operator(cr, CAIRO_OPERATOR_CLEAR);
+     cairo_paint(cr);
+     cairo_set_operator(cr, CAIRO_OPERATOR_OVER);
+-    theme.paint(cr, *theme.inputPanel->background, 0, 0, width, height,
+-                /*alpha=*/1.0);
++    if (theme.name() == "jiqi-cat") {
++        const bool hasUpper =
++            pango_layout_get_character_count(upperLayout_.get()) > 0;
++        const bool hasLower =
++            nCandidates_ > 0 ||
++            pango_layout_get_character_count(lowerLayout_.get()) > 0;
++        double dividerY = 0.0;
++        if (hasUpper && hasLower) {
++            dividerY = absolute<YGNodeLayoutGetTop>(lowerNode_);
++        }
++        paintJiqiCatAnimatedBackground(cr, width, height, hasUpper && hasLower,
++                                       dividerY);
++    } else {
++        theme.paint(cr, *theme.inputPanel->background, 0, 0, width, height,
++                    /*alpha=*/1.0);
++    }
+     const auto &margin = *theme.inputPanel->contentMargin;
+     const auto &textMargin = *theme.inputPanel->textMargin;
+     cairo_set_operator(cr, CAIRO_OPERATOR_OVER);
+diff --git a/src/ui/classic/waylandinputwindow.cpp b/src/ui/classic/waylandinputwindow.cpp
+index 095b76f..c89189d 100644
+--- a/src/ui/classic/waylandinputwindow.cpp
++++ b/src/ui/classic/waylandinputwindow.cpp
+@@ -12,7 +12,9 @@
+ #include <string>
+ #include <utility>
+ #include <vector>
++#include <ctime>
+ #include <cairo.h>
++#include "fcitx-utils/eventloopinterface.h"
+ #include "fcitx-utils/rect.h"
+ #include "fcitx/inputcontext.h"
+ #include "common.h"
+@@ -190,10 +192,37 @@ bool WaylandInputWindow::showCandidateMenu(size_t candidateIndex,
+ }
+ 
+ void WaylandInputWindow::resetPanel() {
++    animTimer_.reset();
+     clearCandidateMenu();
+     panelSurface_.reset();
+ }
+ 
++void WaylandInputWindow::updateAnimationTimer() {
++    const bool needAnim = visible() && (panelSurface_ || panelSurfaceV2_) &&
++                          parent_->theme().name() == "jiqi-cat";
++    if (!needAnim) {
++        animTimer_.reset();
++        return;
++    }
++    if (animTimer_) {
++        return;
++    }
++    constexpr uint64_t kIntervalUsec = 16000; // ~60fps
++    animTimer_ = ui_->parent()->instance()->eventLoop().addTimeEvent(
++        CLOCK_MONOTONIC, now(CLOCK_MONOTONIC) + kIntervalUsec, 2000,
++        [this](EventSourceTime *source, uint64_t) {
++            if (!visible() || (!panelSurface_ && !panelSurfaceV2_) ||
++                parent_->theme().name() != "jiqi-cat") {
++                animTimer_.reset();
++                return false;
++            }
++            repaint();
++            source->setNextInterval(kIntervalUsec);
++            source->setOneShot();
++            return true;
++        });
++}
++
+ void WaylandInputWindow::update(fcitx::InputContext *ic) {
+     const auto oldVisible = visible();
+     auto [width, height] = InputWindow::update(ic);
+@@ -209,6 +238,7 @@ void WaylandInputWindow::update(fcitx::InputContext *ic) {
+ 
+     if (!visible()) {
+         CLASSICUI_DEBUG() << "Hide Wayland Input Window.";
++        animTimer_.reset();
+         hoverIndex_ = -1;
+         window_->hide();
+         repaintIC_.unwatch();
+@@ -270,6 +300,7 @@ void WaylandInputWindow::update(fcitx::InputContext *ic) {
+     }
+     repaint();
+     repaintIC_ = ic->watch();
++    updateAnimationTimer();
+ }
+ 
+ void WaylandInputWindow::repaint() {
+diff --git a/src/ui/classic/waylandinputwindow.h b/src/ui/classic/waylandinputwindow.h
+index 907e840..a92a432 100644
+--- a/src/ui/classic/waylandinputwindow.h
++++ b/src/ui/classic/waylandinputwindow.h
+@@ -10,6 +10,7 @@
+ #include <cstddef>
+ #include <memory>
+ #include <wayland-util.h>
++#include "fcitx-utils/eventloopinterface.h"
+ #include "fcitx-utils/rect.h"
+ #include "fcitx-utils/trackableobject.h"
+ #include "fcitx/inputcontext.h"
+@@ -45,6 +46,7 @@ private:
+     bool showCandidateMenu(size_t candidateIndex, const Rect &anchor);
+     void clearCandidateMenu();
+     void updateBlur();
++    void updateAnimationTimer();
+ 
+     WaylandUI *ui_;
+     wl_fixed_t scroll_ = 0;
+@@ -56,6 +58,7 @@ private:
+     TrackableObjectReference<InputContext> repaintIC_;
+     std::shared_ptr<wayland::ExtBackgroundEffectManagerV1> blurManager_;
+     std::unique_ptr<wayland::ExtBackgroundEffectSurfaceV1> blur_;
++    std::unique_ptr<EventSourceTime> animTimer_;
+ };
+ 
+ } // namespace fcitx::classicui
+diff --git a/src/ui/classic/xcbinputwindow.cpp b/src/ui/classic/xcbinputwindow.cpp
+index dc6f2db..5118b90 100644
+--- a/src/ui/classic/xcbinputwindow.cpp
++++ b/src/ui/classic/xcbinputwindow.cpp
+@@ -19,6 +19,8 @@
+ #include <xcb/xcb_ewmh.h>
+ #include <xcb/xcb_icccm.h>
+ #include <xcb/xproto.h>
++#include <ctime>
++#include "fcitx-utils/eventloopinterface.h"
+ #include "fcitx-utils/rect.h"
+ #include "fcitx/inputcontext.h"
+ #include "inputwindow.h"
+@@ -212,6 +214,7 @@ void XCBInputWindow::update(InputContext *inputContext) {
+     auto [width, height] = InputWindow::update(inputContext);
+     clearCandidateMenu();
+     if (!visible()) {
++        animTimer_.reset();
+         if (oldVisible) {
+             xcb_unmap_window(ui_->connection(), wid_);
+             hoverIndex_ = -1;
+@@ -266,6 +269,30 @@ void XCBInputWindow::update(InputContext *inputContext) {
+     if (!oldVisible) {
+         xcb_map_window(ui_->connection(), wid_);
+     }
++    updateAnimationTimer();
++}
++
++void XCBInputWindow::updateAnimationTimer() {
++    if (!visible() || parent_->theme().name() != "jiqi-cat") {
++        animTimer_.reset();
++        return;
++    }
++    if (animTimer_) {
++        return;
++    }
++    constexpr uint64_t kIntervalUsec = 16000; // ~60fps
++    animTimer_ = ui_->parent()->instance()->eventLoop().addTimeEvent(
++        CLOCK_MONOTONIC, now(CLOCK_MONOTONIC) + kIntervalUsec, 2000,
++        [this](EventSourceTime *source, uint64_t) {
++            if (!visible() || parent_->theme().name() != "jiqi-cat") {
++                animTimer_.reset();
++                return false;
++            }
++            repaint();
++            source->setNextInterval(kIntervalUsec);
++            source->setOneShot();
++            return true;
++        });
+ }
+ 
+ bool XCBInputWindow::filterEvent(xcb_generic_event_t *event) {
+diff --git a/src/ui/classic/xcbinputwindow.h b/src/ui/classic/xcbinputwindow.h
+index bc9b9cc..fb61a08 100644
+--- a/src/ui/classic/xcbinputwindow.h
++++ b/src/ui/classic/xcbinputwindow.h
+@@ -11,6 +11,7 @@
+ #include <memory>
+ #include <xcb/xcb.h>
+ #include <xcb/xproto.h>
++#include "fcitx-utils/eventloopinterface.h"
+ #include "fcitx-utils/rect.h"
+ #include "fcitx/inputcontext.h"
+ #include "inputwindow.h"
+@@ -38,6 +39,7 @@ protected:
+ private:
+     bool showCandidateMenu(size_t candidateIndex, const Rect &anchor);
+     void clearCandidateMenu();
++    void updateAnimationTimer();
+     void repaint();
+     const Rect *getClosestScreen(const Rect &cursorRect) const;
+     int calculatePositionX(const Rect &cursorRect,
+@@ -48,6 +50,7 @@ private:
+     xcb_atom_t atomBlur_;
+ 
+     std::unique_ptr<XCBCandidateMenu> candidateMenu_;
++    std::unique_ptr<EventSourceTime> animTimer_;
+ };
+ 
+ } // namespace fcitx::classicui

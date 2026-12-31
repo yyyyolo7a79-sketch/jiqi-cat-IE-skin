@@ -1,6 +1,6 @@
 # 极其猫输入法皮肤
 
-极其猫条 · 星眠系列，适用于 Windows。横排时，猫头在左，尾巴在右，候选词排在猫肚皮上。
+极其猫条 · 星眠系列，支持 Windows 主流输入法及 Linux Fcitx5。横排时，猫头在左，尾巴在右，候选词排在猫肚皮上。
 
 ## 下载
 
@@ -14,6 +14,7 @@
 | 微软拼音 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [纯色肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
 | 微信输入法 | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | 外挂悬浮程序 | [微信版教程](wetype/使用教程.txt) |
 | 小狼毫 | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | 定制 TSF 组件 | [小狼毫教程](weasel/使用说明.txt) |
+| Fcitx5 (Linux) | 1.0 | [皮肤与补丁目录](fcitx5/) | [Fcitx5 皮肤目录](fcitx5/theme/jiqi-cat) | [Fcitx5 说明与教程](fcitx5/README.md) |
 
 搜狗拼音和 QQ 拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
 
@@ -29,6 +30,7 @@
 - [`weasel/`](weasel/) 包含小狼毫版预览、安装和构建说明。
 - [`wetype/`](wetype/) 包含微信输入法版的使用说明和动画预览，程序随 ZIP 发布。
 - [`msime/`](msime/)：Windows 水杉输入法移植版（0.9.0 双款包、旧版合一包、皮肤源码、说明与预览图）
+- [`fcitx5/`](fcitx5/)：Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、静态免编译皮肤、60fps 动态 `classicui` 补丁及可复用高清 APNG 素材）
 
 ## 搜狗拼音 · 星眠轻摇
 
@@ -91,6 +93,14 @@
 
 两个安装包均包含 `jiqi-cat` 目录，请按水杉客户端版本二选一、勿混装。详细版本选择、安装步骤与常见问题请查看 [水杉输入法说明](msime/README.md) 与 [旧版客户端说明](msime/legacy/README.md)。
 
+## Fcitx5 (Linux) · 星眠轻摇（高清 2.5D 骨骼 60fps 版）
+
+由 [@MingCongChan](https://github.com/MingCongChan) 基于搜狗版 v1.2 进行 **2K 高清重绘与 2.5D 分层骨骼重制**，移植至 Linux Fcitx5（支持 Wayland 与 X11）。提供免编译高清静态皮肤，以及支持 60fps 猫头眨眼摇摆、拆层独立摇尾、无缝矢量肚皮与动态缩放转角星的 `classicui` 源码补丁，并附带可供其他平台复用的 2× 高清 APNG 素材（`fcitx5/hd-assets/`）。
+
+![Linux Fcitx5 横排动画预览：2K 高清猫头眨眼、长发摇摆、尾巴摆动与动态转角星](fcitx5/preview.gif)
+
+详细安装步骤、编译依赖与一键还原说明请查看 [Fcitx5 说明与教程](fcitx5/README.md)。
+
 ---
 
 小狼毫图为试用窗口实际渲染，其余为皮肤素材合成或模拟预览。QQ 版动画素材为 25 FPS，客户端实际播放可能更慢；字号和窗口大小会随输入法设置、客户端渲染及系统缩放变化。
@@ -101,3 +111,4 @@
 
 - [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤、小狼毫定制版及微软拼音、微信输入法动态装饰）
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)）
+- [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、60fps 动态 `classicui` 补丁与可复用高清 APNG 素材）
