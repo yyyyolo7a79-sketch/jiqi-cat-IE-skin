@@ -4,7 +4,7 @@
 
 | 水杉客户端 | 下载 | 横竖排显示 | 安装说明 |
 | --- | --- | --- | --- |
-| Windows 0.9.0 | [v1.3.1 双款 ZIP](downloads/jiqi-cat-v1.3.1-windows.zip?raw=1) | 手动选择「猫条」或「探头」 | [0.9.0 教程](使用教程.txt) |
+| Windows 0.9.0 | [v1.3.1 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) | 手动选择「猫条」或「探头」 | [0.9.0 教程](使用教程.txt) |
 | 支持 `canvas` 和按布局筛选挂件的旧版 Windows 客户端 | [v1.2.0 合一 ZIP](downloads/jiqi-cat-v1.2.0-windows-legacy.zip?raw=1) | 同一款皮肤随横竖排切换造型 | [旧版教程与预览](legacy/README.md) |
 
 **两个安装包都含 `jiqi-cat`，请勿混装。** 升级前先把已有的 `jiqi-cat` 和 `jiqi-cat-peek` 文件夹移到皮肤目录之外备份。0.9.0 用户请选 v1.3.1，使用旧版合一包可能导致两个猫头重叠。
@@ -22,7 +22,7 @@ v1.3.1 缩小了「猫条」候选框的上下留白和词间距，调整了猫�
 
 ## Windows 0.9.0：安装与启用
 
-1. 下载 [v1.3.1 双款 ZIP](downloads/jiqi-cat-v1.3.1-windows.zip?raw=1) 并**全部解压**。水杉读取的是文件夹，不是 ZIP 或搜狗的 `.ssf` 文件。
+1. 下载 [v1.3.1 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) 并**全部解压**。水杉读取的是文件夹，不是 ZIP 或搜狗的 `.ssf` 文件。
 2. 在水杉 **设置 → 主题 → 外部皮肤** 中点 **打开目录**。把解压出的 `jiqi-cat` 和 `jiqi-cat-peek` 两个文件夹并排复制进去。升级前如有自定义修改，请先把旧文件夹备份到皮肤目录之外。
 3. 点 **刷新皮肤**，切换到 **自定义主题**，为浅色和深色模式选择喜欢的皮肤。两种模式可以选同一款。
 4. 打开记事本，切到水杉中文输入模式，输入 `jiqimao`，先不要按空格，查看候选框。

@@ -2,7 +2,7 @@
 Windows 水杉输入法 0.9.0 使用教程
 
 一、安装
-1. 下载仓库中的 msime/downloads/jiqi-cat-v1.3.1-windows.zip，右键选择「全部解压」。
+1. 下载水杉 0.9.0 双款压缩包（Release 中的 jiqi-cat-msime-1.3.1-windows.zip 或仓库 msime/downloads/jiqi-cat-v1.3.1-windows.zip），右键选择「全部解压」。
 2. 打开水杉设置 → 主题 → 外部皮肤 → 打开目录。请使用这里显示的实际路径，不要照搬其他电脑的安装路径。
 3. 升级前，先把已有的 jiqi-cat 和 jiqi-cat-peek 移到皮肤目录之外备份。
 4. 将解压出的 jiqi-cat 和 jiqi-cat-peek 两个文件夹直接复制进去。每个文件夹的第一层都应有 skin.toml、preview.png 和 assets。若下载的是整个仓库，复制 msime/skins 里面的两个文件夹即可。
