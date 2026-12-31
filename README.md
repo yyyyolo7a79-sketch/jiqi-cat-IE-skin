@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | 搜狗拼音 | 1.2 | [搜狗版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) | [搜狗教程](sogou/使用教程.txt) |
 | QQ 拼音 | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) | [QQ 教程](qq/使用教程.txt) |
-| 水杉输入法 | v1.3.0 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.3.0-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
+| 水杉输入法 | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](msime/downloads/jiqi-cat-v1.3.1-windows.zip?raw=1) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
 | 微软拼音 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [纯色肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
 | 微信输入法 | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | 外挂悬浮程序 | [微信版教程](wetype/使用教程.txt) |
 | 小狼毫 | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | 定制 TSF 组件 | [小狼毫教程](weasel/使用说明.txt) |
@@ -83,7 +83,7 @@
 
 ## 水杉输入法 · 星眠轻摇
 
-由 [@Muou2023](https://github.com/Muou2023) 基于搜狗版 v1.2 移植，提供适用于 Windows 水杉 0.9.0 的双款皮肤（`v1.3.0`，含「猫条」与「探头」）以及适用于旧版客户端的横竖排合一皮肤（`v1.2.0`）。
+由 [@Muou2023](https://github.com/Muou2023) 基于搜狗版 v1.2 移植，提供适用于 Windows 水杉 0.9.0 的双款皮肤（`v1.3.1`，横排推荐「猫条」，竖排推荐「探头」）以及适用于旧版客户端的横竖排合一皮肤（`v1.2.0`）。
 
 | 猫条 · 推荐横排 | 探头 · 推荐竖排 |
 | :---: | :---: |

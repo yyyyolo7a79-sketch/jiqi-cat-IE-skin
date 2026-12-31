@@ -1,7 +1,7 @@
 schema_version = 2
 id = "jiqi-cat-peek"
-name = "极其猫条·星眠轻摇 · 探头"
-version = "1.3.0"
+name = "极其猫条·星眠轻摇 · 探头（竖排推荐）"
+version = "1.3.1"
 preview = "preview.png"
 author = "PC"
 description = "左上角动态猫头，推荐竖排。兼容横排和竖排。"
