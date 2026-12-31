@@ -1,38 +1,77 @@
+<div align="center">
+
+<img src="docs/images/logo.png" width="112" height="112" alt="极其猫条 · 星眠 标志">
+
 # 极其猫输入法皮肤
 
-极其猫条 · 星眠系列，支持 Windows 主流输入法及 Linux Fcitx5。横排时，猫头在左，尾巴在右，候选词排在猫肚皮上。
+**极其猫条 · 星眠系列，支持 Windows 主流输入法与 Linux Fcitx5**
 
-## 下载
+<!-- languages:start -->
+<p align="center">
+  <a href="#极其猫输入法皮肤"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-CN-active-dark.svg"><img src="docs/images/languages/zh-CN-active-light.svg" alt="简体中文" height="32"></picture></a>
+  <a href="readme/README.zh-TW.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-TW-inactive-dark.svg"><img src="docs/images/languages/zh-TW-inactive-light.svg" alt="繁體中文" height="32"></picture></a>
+  <a href="readme/README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/en-inactive-dark.svg"><img src="docs/images/languages/en-inactive-light.svg" alt="English" height="32"></picture></a>
+  <a href="readme/README.ja.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ja-inactive-dark.svg"><img src="docs/images/languages/ja-inactive-light.svg" alt="日本語" height="32"></picture></a>
+  <a href="readme/README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ko-inactive-dark.svg"><img src="docs/images/languages/ko-inactive-light.svg" alt="한국어" height="32"></picture></a>
+</p>
+<!-- languages:end -->
 
-按输入法选一行。压缩包内附安装说明，**微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 两版首次运行默认开启「登录时自动启动」。手动双击时，提示窗与托盘菜单共用同一个自启开关，取消后会记住选择。关闭提示窗后动画继续运行，启用自启后，下次登录时静默启动。
+[![下载量](https://img.shields.io/github/downloads/yyyyolo7a79-sketch/jiqi-cat-IE-skin/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=2ea44f)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
+[![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
+[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-下载)
+[![支持输入法](https://img.shields.io/badge/%E8%BE%93%E5%85%A5%E6%B3%95-7%20%E6%AC%BE-5398d6)](#-下载)
+[![全部发布](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=%E5%8F%91%E5%B8%83%E9%A1%B5&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
-| 输入法 | 版本 | 下载压缩包 | 直接下载皮肤 | 使用说明 |
-| --- | --- | --- | --- | --- |
-| 搜狗拼音 | 1.2 | [搜狗版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) | [搜狗教程](sogou/使用教程.txt) |
-| QQ 拼音 | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) | [QQ 教程](qq/使用教程.txt) |
-| 水杉输入法 | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](msime/downloads/jiqi-cat-v1.3.1-windows.zip?raw=1) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
-| 微软拼音 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
-| 微信输入法 | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) | [微信版教程](wetype/使用教程.txt) |
-| 小狼毫 | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [试用程序](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 源码](weasel/src/) | [小狼毫教程](weasel/使用说明.txt) |
-| Fcitx5 (Linux) | 1.0 | [皮肤与补丁目录](fcitx5/) | [Fcitx5 皮肤目录](fcitx5/theme/jiqi-cat) | [Fcitx5 说明与教程](fcitx5/README.md) |
+[下载](#-下载) · [目录结构](#-目录结构) · [效果预览](#-效果预览与各版本说明) · [贡献者](#-contributors) · [Star 趋势](#-star-趋势)
+
+</div>
+
+<p align="center">
+  <img src="sogou/preview/preview.gif" alt="极其猫条 · 星眠轻摇 横排动态预览，猫头在左、尾巴在右，候选词排在猫肚皮上">
+</p>
+
+横排时，猫头在左，尾巴在右，候选词排在猫肚皮上。已覆盖搜狗拼音、QQ 拼音、水杉输入法、微软拼音、微信输入法、小狼毫（Rime Weasel）以及 Linux Fcitx5，仓库内同时提供对应版本的构建源码与可执行程序。
+
+## 📦 下载
+
+> [!NOTE]
+> **微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 两版首次运行默认开启「登录时自动启动」。手动双击时，提示窗与托盘菜单共用同一个自启开关，取消后会记住选择。关闭提示窗后动画继续运行，启用自启后，下次登录时静默启动。
+
+按输入法选一行。压缩包内附安装说明，也可以直接下载皮肤文件或程序。
+
+| 输入法 | 平台 | 版本 | 下载压缩包 | 直接下载 / 源码 | 使用说明 |
+| --- | --- | --- | --- | --- | --- |
+| 搜狗拼音 | Windows | 1.2 | [搜狗版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) · [源码](sogou/src/) | [搜狗教程](sogou/使用教程.txt) |
+| QQ 拼音 | Windows | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [源码](qq/src/) | [QQ 教程](qq/使用教程.txt) |
+| 水杉输入法 | Windows | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](msime/downloads/jiqi-cat-v1.3.1-windows.zip?raw=1) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
+| 微软拼音 | Windows | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) · [源码](microsoft-pinyin/src/) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
+| 微信输入法 | Windows | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [源码](wetype/src/) | [微信版教程](wetype/使用教程.txt) |
+| 小狼毫 | Windows | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [试用程序](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 源码](weasel/src/) | [小狼毫教程](weasel/使用说明.txt) |
+| Fcitx5 | Linux | 1.0 | [皮肤与补丁目录](fcitx5/) | [Fcitx5 皮肤目录](fcitx5/theme/jiqi-cat) | [Fcitx5 说明与教程](fcitx5/README.md) |
 
 搜狗拼音和 QQ 拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
 
-**升级微软或微信版**时，请先右键旧版托盘猫头，选择「退出星眠」，再把新版解压到原目录。如果要换目录，请先在旧版取消自启，换目录后按需重新勾选。
+> [!TIP]
+> **升级微软或微信版**时，请先右键旧版托盘猫头，选择「退出星眠」，再把新版解压到原目录。如果要换目录，请先在旧版取消自启，换目录后按需重新勾选。
 
-## 目录结构
+## 📂 目录结构
 
 仓库按输入法分目录整理：
 
-- [`sogou/`](sogou/)：Windows 搜狗拼音皮肤（`.ssf`）、使用教程、预览图与生成脚本（`src/`）
-- [`qq/`](qq/)：Windows QQ 拼音皮肤（`.qpys`）、使用教程、预览图与生成脚本/素材（`src/`）
-- [`microsoft-pinyin/`](microsoft-pinyin/)：Windows 微软拼音外挂程序（`StarCat.exe`）、完整 C# 源码（`src/`）、纯色背景、使用教程与预览图
-- [`weasel/`](weasel/)：Windows 小狼毫原生动画版 GPL v3 组件源码（`src/`）、安装/还原脚本（`scripts/`）、候选窗试用程序（`星眠小狼毫试用.exe`）、说明与预览图
-- [`wetype/`](wetype/)：Windows 微信输入法外挂程序（`StarCatWeType.exe`）、完整 C# 源码（`src/`）、使用教程与动画预览
-- [`msime/`](msime/)：Windows 水杉输入法移植版（0.9.0 双款包、旧版合一包、皮肤源码、说明与预览图）
-- [`fcitx5/`](fcitx5/)：Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、静态免编译皮肤、60fps 动态 `classicui` 补丁及可复用高清 APNG 素材）
+| 目录 | 内容说明 |
+| --- | --- |
+| [`sogou/`](sogou/) | Windows 搜狗拼音皮肤（`.ssf`）、使用教程、预览图与生成脚本（`src/`） |
+| [`qq/`](qq/) | Windows QQ 拼音皮肤（`.qpys`）、使用教程、预览图与生成脚本/素材（`src/`） |
+| [`microsoft-pinyin/`](microsoft-pinyin/) | Windows 微软拼音外挂程序（`StarCat.exe`）、完整 C# 源码（`src/`）、纯色背景、使用教程与预览图 |
+| [`weasel/`](weasel/) | Windows 小狼毫原生动画版 GPL v3 组件源码（`src/`）、安装/还原脚本（`scripts/`）、候选窗试用程序（`星眠小狼毫试用.exe`）、说明与预览图 |
+| [`wetype/`](wetype/) | Windows 微信输入法外挂程序（`StarCatWeType.exe`）、完整 C# 源码（`src/`）、使用教程与动画预览 |
+| [`msime/`](msime/) | Windows 水杉输入法移植版（0.9.0 双款包、旧版合一包、皮肤源码、说明与预览图） |
+| [`fcitx5/`](fcitx5/) | Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、静态免编译皮肤、60fps 动态 `classicui` 补丁及可复用高清 APNG 素材） |
+| [`readme/`](readme/) | 繁體中文、English、日本語、한국어 多语言 README |
 
-## 搜狗拼音 · 星眠轻摇
+## 🎨 效果预览与各版本说明
+
+### 搜狗拼音 · 星眠轻摇
 
 ![搜狗横排动画，猫头轻摇、眨眼、动耳，尾巴摆动](sogou/preview/preview.gif)
 
@@ -45,7 +84,7 @@
 
 </details>
 
-## QQ 拼音 · 星眠
+### QQ 拼音 · 星眠
 
 ![QQ 横排预览，猫头固定在左侧，右侧尾巴摆动](qq/preview/qq.gif)
 
@@ -53,7 +92,7 @@
 
 1.9.1 将猫头固定在左侧底图，避免展开多行时与尾巴重叠。猫头不眨眼、不摇动，右侧尾巴和星光保留动画。勾选「单行模式」可切回静态布局。
 
-## 小狼毫 · 星眠（原生动画版）
+### 小狼毫 · 星眠（原生动画版）
 
 ![小狼毫候选窗实际渲染，猫头在左，猫尾在右](weasel/preview.png)
 
@@ -61,9 +100,9 @@
 
 [下载 1.0](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) 并完整解压，先运行「只检查.cmd」，再双击「一键备份并替换.cmd」。可选朙月拼音默认简体。**保存工作后重启电脑**，让已打开的应用也加载新组件。升级小狼毫前建议运行「一键还原.cmd」并重启。
 
-[安装与还原](weasel/使用说明.txt) · [构建说明](weasel/构建说明.md) · [发布页及校验值](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/weasel-v1.0)。压缩包包含对应的 GPL v3 组件源码。
+[安装与还原](weasel/使用说明.txt) · [构建说明](weasel/构建说明.md) · [发布页及校验值](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/weasel-v1.0)。压缩包及 [`weasel/src/`](weasel/src/) 包含对应的 GPL v3 组件源码。
 
-## 微软拼音 · 星眠（外挂悬浮版）
+### 微软拼音 · 星眠（外挂悬浮版）
 
 ![微软拼音横排候选栏，左侧猫头眨眼，右侧尾巴轻摆](microsoft-pinyin/preview.gif)
 
@@ -73,7 +112,7 @@
 
 已在 Windows 11 25H2 横排候选栏上试用。系统版本、缩放和贴边位置可能影响跟随效果。程序未签名，校验值见发布页。[安装和卸载说明](microsoft-pinyin/使用教程.txt)
 
-## 微信输入法 · 星眠（外挂悬浮版）
+### 微信输入法 · 星眠（外挂悬浮版）
 
 **这是独立运行的 Windows 托盘程序，不是微信输入法原生皮肤。** 它跟随横排候选栏绘制猫头、边框和尾巴。候选词、底色和选词操作仍由微信输入法负责。
 
@@ -83,7 +122,7 @@
 
 在 Windows 11 25H2、微信输入法 3.0.4.51 下试用。快速输入时可能有短暂延迟，Windows 搜索等系统面板可能遮住装饰。程序未签名，校验值见[发布页](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/wetype-v0.7)。[使用和卸载说明](wetype/使用教程.txt)
 
-## 水杉输入法 · 星眠轻摇
+### 水杉输入法 · 星眠轻摇
 
 由 [@Muou2023](https://github.com/Muou2023) 基于搜狗版 v1.2 移植，提供适用于 Windows 水杉 0.9.0 的双款皮肤（`v1.3.1`，横排推荐「猫条」，竖排推荐「探头」）以及适用于旧版客户端的横竖排合一皮肤（`v1.2.0`）。
 
@@ -93,7 +132,7 @@
 
 两个安装包均包含 `jiqi-cat` 目录，请按水杉客户端版本二选一、勿混装。详细版本选择、安装步骤与常见问题请查看 [水杉输入法说明](msime/README.md) 与 [旧版客户端说明](msime/legacy/README.md)。
 
-## Fcitx5 (Linux) · 星眠轻摇（高清 2.5D 骨骼 60fps 版）
+### Fcitx5 (Linux) · 星眠轻摇（高清 2.5D 骨骼 60fps 版）
 
 由 [@MingCongChan](https://github.com/MingCongChan) 基于搜狗版 v1.2 进行 **2K 高清重绘与 2.5D 分层骨骼重制**，移植至 Linux Fcitx5（支持 Wayland 与 X11）。提供免编译高清静态皮肤，以及支持 60fps 猫头眨眼摇摆、拆层独立摇尾、无缝矢量肚皮与动态缩放转角星的 `classicui` 源码补丁，并附带可供其他平台复用的 2× 高清 APNG 素材（`fcitx5/hd-assets/`）。
 
@@ -103,12 +142,28 @@
 
 ---
 
-小狼毫图为试用窗口实际渲染，其余为皮肤素材合成或模拟预览。QQ 版动画素材为 25 FPS，客户端实际播放可能更慢；字号和窗口大小会随输入法设置、客户端渲染及系统缩放变化。
+<sub>小狼毫图为试用窗口实际渲染，其余为皮肤素材合成或模拟预览。QQ 版动画素材为 25 FPS，客户端实际播放可能更慢；字号和窗口大小会随输入法设置、客户端渲染及系统缩放变化。</sub>
 
-## Contributors
+## 🤝 Contributors
 
 感谢所有为本项目提供制作、移植与支持的贡献者：
 
 - [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤、小狼毫定制版及微软拼音、微信输入法动态装饰）
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)、[#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、60fps 动态 `classicui` 补丁与可复用高清 APNG 素材，[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）
+
+## ⭐ Star 趋势
+
+如果这套极其猫皮肤陪伴你的日常打字带来了好心情，欢迎点亮一颗 Star，让更多人发现它。
+
+<a href="https://www.star-history.com/#yyyyolo7a79-sketch/jiqi-cat-IE-skin&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yyyyolo7a79-sketch/jiqi-cat-IE-skin&type=Date&theme=dark">
+    <img src="https://api.star-history.com/svg?repos=yyyyolo7a79-sketch/jiqi-cat-IE-skin&type=Date" alt="jiqi-cat-IE-skin 的 Star 数量变化">
+  </picture>
+</a>
+
+<div align="center">
+<br>
+<sub>极其猫输入法皮肤 · 极其猫条 · 星眠系列</sub>
+</div>
