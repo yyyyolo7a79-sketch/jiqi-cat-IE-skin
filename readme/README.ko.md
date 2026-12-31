@@ -39,7 +39,7 @@
 
 | 입력기 | OS | 버전 | ZIP 패키지 | 직접 다운로드 / 소스 | 가이드 |
 | --- | --- | --- | --- | --- | --- |
-| 소고우 병음 (Sogou) | Windows | 1.2 | [Sogou ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [.ssf 스킨](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) · [소스](../sogou/src/) | [설명서 (중)](../sogou/使用教程.txt) |
+| 소고우 병음 (Sogou) | Windows | 1.2.1 (추천) / 1.2 | [Sogou 1.2.1 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2.1/jiqi-cat-sogou-1.2.1.zip) / [구버전 1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [1.2.1 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.1.ssf) · [소스](../sogou/src/) | [설명서 (중)](../sogou/使用教程.txt) |
 | QQ 병음 | Windows | 1.9.1 | [QQ ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [.qpys 스킨](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [소스](../qq/src/) | [설명서 (중)](../qq/使用教程.txt) |
 | 수삼 입력기 (MSIME) | Windows | v1.3.1 / v1.2.0 | [0.9.0 2종 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) / [구버전 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [스킨 폴더](../msime/skins) | [수삼 가이드](../msime/README.md) |
 | Microsoft 병음 | Windows | 0.12 | [MS Pinyin ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [배경](../microsoft-pinyin/星眠肚皮.jpg) · [소스](../microsoft-pinyin/src/) | [설명서 (중)](../microsoft-pinyin/使用教程.txt) |
@@ -95,6 +95,7 @@ Windows x64 Weasel 0.18.0 전용(GPL v3). 상주 오버레이 없이 후보창�
 - [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 원작자 및 메인테이너 (Sogou, QQ, Rime Weasel 커스텀, Microsoft 병음·WeType 오버레이)
 - [@Muou2023](https://github.com/Muou2023) — Windows 수삼 입력기 포팅 ([#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1), [#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2))
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 포팅 (2× HD 2.5D 60fps 패치 및 고해상도 APNG 에셋, [#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3))
+- [@runrun9494](https://github.com/runrun9494) (Bilibili: 化了) — Windows 소고우 병음 v1.2.1 오드아이 수정, 5초 눈깜빡임/속눈썹 애니메이션 및 꼬리 끝 디테일 개선 ([#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4))
 
 ## ⭐ Star 추이
 

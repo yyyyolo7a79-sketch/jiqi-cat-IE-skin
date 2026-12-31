@@ -191,8 +191,8 @@ def button(t,j):
  d.text((12,11),t,font=font(16),anchor='mm',fill=['#543677','#a23670','white'][j])
  return p
 ini="""[General]
-skin_name=极其猫条·星眠轻摇 1.2
-skin_version=1.2
+skin_name=极其猫条·星眠轻摇 1.2.1
+skin_version=1.2.1
 skin_author=PC
 skin_info=星光摇尾 · 横卧猫条
 [Display]
@@ -238,7 +238,7 @@ def png(seq):
  if isinstance(seq,list):anim(b,seq,'PNG')
  else:seq.save(b,'PNG')
  return b.getvalue()
-out=Path('极其猫条·星眠轻摇 1.2.ssf')
+out=Path('极其猫条·星眠轻摇 1.2.1.ssf')
 with zipfile.ZipFile(out,'w',8) as z:
  z.writestr('skin.ini',ini.replace('\n','\r\n').encode('utf16'))
  for n,p in assets.items():z.writestr(n,png(p))
@@ -313,4 +313,4 @@ for f in frames:
  assert v.crop((0,133,80,224)).getbbox() is None
  assert f.getpixel((200,98))[3]==255
 assert len(set(f.crop((115,46,356,93)).tobytes() for f in frames))==1
-print('All 32 frames: transparent below portrait, stable text region')
+print('All 64 frames: transparent below portrait, stable text region')

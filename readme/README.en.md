@@ -41,7 +41,7 @@ Choose your IME below. Every ZIP archive bundles setup instructions, or grab the
 
 | IME | Platform | Version | ZIP Package | Direct File / Source | Guide |
 | --- | --- | --- | --- | --- | --- |
-| Sogou Pinyin | Windows | 1.2 | [Sogou ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [.ssf Skin](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) · [Source](../sogou/src/) | [Guide (ZH)](../sogou/使用教程.txt) |
+| Sogou Pinyin | Windows | 1.2.1 (Recommended) / 1.2 | [Sogou 1.2.1 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2.1/jiqi-cat-sogou-1.2.1.zip) / [Classic 1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [1.2.1 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.1.ssf) · [Source](../sogou/src/) | [Guide (ZH)](../sogou/使用教程.txt) |
 | QQ Pinyin | Windows | 1.9.1 | [QQ ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [.qpys Skin](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [Source](../qq/src/) | [Guide (ZH)](../qq/使用教程.txt) |
 | Metasequoia (水杉) | Windows | v1.3.1 / v1.2.0 | [0.9.0 Dual ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) / [Legacy ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [Skins Folder](../msime/skins) | [MSIME Guide](../msime/README.md) |
 | Microsoft Pinyin | Windows | 0.12 | [MS Pinyin ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [Background](../microsoft-pinyin/星眠肚皮.jpg) · [Source](../microsoft-pinyin/src/) | [Guide (ZH)](../microsoft-pinyin/使用教程.txt) |
@@ -70,7 +70,7 @@ Choose your IME below. Every ZIP archive bundles setup instructions, or grab the
 
 ![Sogou horizontal animation preview](../sogou/preview/preview.gif)
 
-Displays the full animated cat-strip horizontally (swaying head, blinking, ear flicks, wagging tail) and switches to a left-side head in vertical mode.
+Displays the full animated cat-strip horizontally (swaying head, blinking, ear flicks, wagging tail) and switches to a left-side head in vertical mode. **v1.2.1 is recommended** (refined by [@runrun9494](https://github.com/runrun9494): fixes mirrored heterochromia colors, upgrades eyebrows & smooth 4-frame 5s blink animation, and cleans tail-tip artifacts); [Classic v1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/v1.2) remains available as a smaller alternative.
 
 <details>
 <summary>View Sogou status bar, horizontal & vertical layouts</summary>
@@ -122,6 +122,7 @@ Created by [@MingCongChan](https://github.com/MingCongChan) with 2K HD redraws a
 - [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — Original author & maintainer (Sogou, QQ Pinyin, Rime Weasel native mod, Microsoft Pinyin & WeType overlays)
 - [@Muou2023](https://github.com/Muou2023) — Windows Metasequoia IME port (0.9.0 dual skins & legacy unified skin, [#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1), [#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2))
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 port (2× HD 2.5D skeletal rework, 60fps `classicui` patch & reusable HD APNG assets, [#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3))
+- [@runrun9494](https://github.com/runrun9494) (Bilibili: 化了) — Windows Sogou Pinyin v1.2.1 heterochromia fix, smooth 5s blink/eyelash animation & tail-tip cleanup ([#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4))
 
 ## ⭐ Star History
 

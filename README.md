@@ -41,7 +41,7 @@
 
 | 输入法 | 平台 | 版本 | 下载压缩包 | 直接下载 / 源码 | 使用说明 |
 | --- | --- | --- | --- | --- | --- |
-| 搜狗拼音 | Windows | 1.2 | [搜狗版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.ssf) · [源码](sogou/src/) | [搜狗教程](sogou/使用教程.txt) |
+| 搜狗拼音 | Windows | 1.2.1（推荐） / 1.2 | [搜狗版 1.2.1 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2.1/jiqi-cat-sogou-1.2.1.zip) / [原版 1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 1.2.1 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.1.ssf) · [源码](sogou/src/) | [搜狗教程](sogou/使用教程.txt) |
 | QQ 拼音 | Windows | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [源码](qq/src/) | [QQ 教程](qq/使用教程.txt) |
 | 水杉输入法 | Windows | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
 | 微软拼音 | Windows | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) · [源码](microsoft-pinyin/src/) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
@@ -76,6 +76,8 @@
 ![搜狗横排动画，猫头轻摇、眨眼、动耳，尾巴摆动](sogou/preview/preview.gif)
 
 横排显示完整猫条，竖排只在候选框左侧保留猫头。右键搜狗状态栏，进入「设置属性」切换排列方式。
+
+**优先推荐 1.2.1**（由 [@runrun9494](https://github.com/runrun9494) 优化）：修复横竖排异瞳左右方向、升级真眉毛与 4 帧过渡 5 秒眨眼动画、清理尾巴尖多余像素与外围零散浮星。如需体积更小（2.45 MB）或更喜欢外围浮星较多的原版，可选用 [原版 1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/tag/v1.2)。
 
 <details>
 <summary>查看搜狗状态栏、横排与竖排布局</summary>
@@ -151,6 +153,7 @@
 - [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤、小狼毫定制版及微软拼音、微信输入法动态装饰）
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)、[#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、60fps 动态 `classicui` 补丁与可复用高清 APNG 素材，[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）
+- [@runrun9494](https://github.com/runrun9494)（B站：化了） — Windows 搜狗拼音 v1.2.1 异瞳方向修复、真眉毛与 5 秒顺滑眨眼动画及细节精修（[#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4)）
 
 ## ⭐ Star 趋势
 
