@@ -18,9 +18,19 @@ S=3
 def paste(im,p,x,y,w):
  im.alpha_composite(p.resize((round(w*S),round(p.height*w*S/p.width)),1),(round(x*S),round(y*S)))
 def rot(p):return p.transpose(I.Transpose.ROTATE_270)
-tail=rot(src.crop((875,2130,1250,2555)))
+_tail=src.crop((875,2130,1250,2555))
+_tm=I.new('L',_tail.size,0); D.Draw(_tm).polygon([(0,0),(150,0),(95,185),(55,120),(0,190)],255)
+_tail.putalpha(I.fromarray((np.array(_tail.getchannel('A'))*(np.array(_tm)==0)).astype('uint8')))
+tail=rot(_tail)
 feet=rot(src.crop((465,2250,886,2620)))
 head=src.crop((200,0,1230,810))
+# erase the two big floating stars baked into the head art (they sit on
+# transparent background, so clearing alpha is enough); they will be
+# redrawn as small fixed panel stars with the usual pulse
+_hm=I.new('L',head.size,0); _hd=D.Draw(_hm)
+_hd.rectangle((0,380,145,540),255)
+_hd.rectangle((895,130,1030,295),255)
+head.putalpha(I.fromarray((np.array(head.getchannel('A'))*(np.array(_hm)==0)).astype('uint8')))
 hair=src.crop((200,810,1230,1750))
 D.Draw(hair).polygon([(285,0),(729,0),(729,620),(729,940),(285,940)],0)
 hair=rot(hair)
@@ -78,22 +88,66 @@ def frame(k):
    d.rectangle((x*S,y*S,(x+1)*S,(y+2)*S),(int(132+113*u),int(131+34*u),243))
  d.line((59*S,68*S,300*S,68*S),'#dbc6e4',2)
  h=head.copy()
- if k in (17,18,19):
-  q=D.Draw(h)
+ # swap iris colours to match the original character (pink/yellow reversed)
+ for _cx,_cy,_shift in [(418,487,70),(599,469,-70)]:
+  _b=(_cx-55,_cy-45,_cx+55,_cy+55); _e=h.crop(_b).convert('HSV'); _a=np.array(_e).astype(int)
+  _m=(_a[:,:,1]>55)&(_a[:,:,2]>50)
+  _a[:,:,0]=np.where(_m,(_a[:,:,0]+_shift)%256,_a[:,:,0])
+  _e=I.fromarray(_a.astype('uint8'),'HSV').convert('RGBA'); _e.putalpha(h.crop(_b).getchannel('A')); h.paste(_e,(_b[0],_b[1]))
+ if k in (17,18,19,20):
+  # Blink, per tutorial: upper lid does nearly all the work, lower lid
+  # rises only slightly, brow dips a touch, closed line sits low with a
+  # slight bow, and timing is down-fast / up-slow.
+  amt={17:.7,18:1.,19:.5,20:.25}[k]
   for x,y in [(418,487),(599,469)]:
-   q.ellipse((x-42,y-43,x+41,y+48),'#fff2ea')
-   q.arc((x-39,y-26,x+39,y+16),6,174,'#21102a',9)
+   box=(x-66,y-76,x+66,y+58)
+   patch=h.crop(box)
+   q=D.Draw(h)
+   q.polygon([(x-64,y-34),(x-52,y-58),(x-24,y-70),(x+18,y-70),(x+50,y-60),(x+64,y-34),(x+54,y+22),(x+28,y+50),(x-28,y+52),(x-54,y+24)],'#fff2ea')
+   lid=y-56+amt*70
+   if amt<1:
+    # half blink: restore the lower iris below the descending lid
+    cut=int(lid+10-box[1])
+    h.paste(patch.crop((0,cut,patch.width,patch.height)),(box[0],box[1]+cut))
+    # lower lid rises only slightly: skin covers a sliver at the bottom
+    q=D.Draw(h)
+    q.rectangle((x-48,y+52-amt*10,x+48,y+56),'#fff2ea')
+   # rigid lashes: lift the original thick lash band out by darkness and
+   # paste it lower, adding only a slight bow as it descends
+   strip=patch.crop((0,0,patch.width,52))
+   arr=np.asarray(strip).astype(int)
+   # lashes are near-black and neutral; the diagonal strokes are bangs,
+   # which are purple, so exclude anything with a strong colour cast
+   dark=(arr[:,:,:3].min(2)<95)&(arr[:,:,3]>200)&((arr[:,:,:3].max(2)-arr[:,:,:3].min(2))<45)
+   dark[:6,:]=False; dark[46:,:]=False
+   dark[:,:14]=False; dark[:,118:]=False  # trim outline bits beyond the lash ends
+   brow=dark.copy(); brow[22:,:]=False     # brow strokes above the lash band
+   lash=dark.copy(); lash[:22,:]=False
+   # brow dips just a touch
+   h.paste(strip,(box[0],box[1]+int(amt*5)),I.fromarray((brow*255).astype('uint8')))
+   # lash band travels down, centre bowing slightly lower than the ends
+   bow=np.zeros_like(lash)
+   for cx in range(lash.shape[1]):
+    shift=int(round(amt*7*(1-((cx-66)/66)**2)))
+    bow[:,cx]=np.roll(lash[:,cx],shift)
+   h.paste(strip,(box[0],box[1]+int(amt*70)),I.fromarray((bow*255).astype('uint8')))
  h=sway(h,t)
- portraits.append(crisp(face(h).transpose(I.Transpose.FLIP_LEFT_RIGHT).transpose(I.Transpose.ROTATE_90).resize((87,121),1)))
+ _p=crisp(face(h).transpose(I.Transpose.FLIP_LEFT_RIGHT).transpose(I.Transpose.ROTATE_90).resize((87,121),1))
+ _pm=I.new('L',_p.size,0); _pd=D.Draw(_pm)
+ _pd.rectangle((34,0,87,14),255)
+ _pd.rectangle((0,100,26,121),255)
+ _pd.rectangle((26,112,46,121),255)
+ _p.putalpha(I.fromarray((np.array(_p.getchannel('A'))*(np.array(_pm)==0)).astype('uint8')))
+ portraits.append(_p)
  paste(im,rot(h),312,2,105)
- for x,y,r,j in [(47,41,9,0),(47,101,9,1),(24,24,4,2),(312,38,6,3),(312,104,8,4),(411,99,5,5),(405,10,4,6)]:
+ for x,y,r,j in [(47,41,9,0),(47,101,9,1),(312,38,6,3),(312,104,8,4)]:
   star(im,x,y,r*(1+.31*math.sin(t*2-j)))
  for x in [62,74,80,284,294,304]:
   for y in [39,104]:
    r=1.6+1.5*math.sin(t*2-x/10)
    d.ellipse(((x-r)*S,(y-r)*S,(x+r)*S,(y+r)*S),'#fffbd8')
  return crisp(im.resize((420,144),1))
-frames=[frame(k) for k in range(32)]
+frames=[frame(k) for k in range(64)]  # two sway cycles, blink only in the first
 font=lambda n:F.truetype('C:/Windows/Fonts/msyhbd.ttc',n)
 def preview(i):
  p=I.new('RGB',i.size,'#e9e7fa');p.paste(i,mask=i)
@@ -202,8 +256,8 @@ with zipfile.ZipFile(out) as z:
   if n.endswith('.png'):
    pic=I.open(io.BytesIO(z.read(n)))
    if n in ('cat.png','vertical.png'):
-    assert pic.n_frames==32 and pic.info['loop']==0
-    for k in range(32):
+    assert pic.n_frames==64 and pic.info['loop']==0
+    for k in range(64):
      pic.seek(k)
      assert pic.convert('RGBA').tobytes()==(frames[k] if n=='cat.png' else vpanel(frames[k])).tobytes()
    else:pic.load()
@@ -220,8 +274,8 @@ for j,w in enumerate((278,735)):
   assert q.crop((w-85,0,w,144)).tobytes()==f.crop((335,0,420,144)).tobytes()
  sheet.paste(q,(10,j*144),q)
 sheet.save('widths.png')
-with I.open('preview.gif') as gif:assert gif.n_frames==32
-print('32 frames, widths OK')
+with I.open('preview.gif') as gif:assert gif.n_frames==64
+print('64 frames, widths OK')
 
 samples=I.new('RGB',(840,288),'#e9e7fa')
 for j,k in enumerate((0,8,18,24)):
