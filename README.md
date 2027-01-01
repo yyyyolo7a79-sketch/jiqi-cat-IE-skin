@@ -34,6 +34,9 @@
 
 ## 📦 下载
 
+> [!IMPORTANT]
+> **招募 Windows 10 微软拼音测试者** · 如果能预览动画、打字却没有猫条，请用 [独立诊断工具](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-probe-v1.0/jiqi-cat-pinyin-probe-1.0.zip) 测试约 15 秒。[测试步骤、隐私说明和反馈入口](microsoft-pinyin/diagnostic/)。工具不会开启自启或自动上传。0.12 尚未确认 Win10 兼容，找不到「文本输入」时可跳过背景设置。
+
 > [!NOTE]
 > **微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 两版首次运行默认开启「登录时自动启动」。手动双击时，提示窗与托盘菜单共用同一个自启开关，取消后会记住选择。关闭提示窗后动画继续运行，启用自启后，下次登录时静默启动。
 
@@ -44,7 +47,7 @@
 | 搜狗拼音 | Windows | 1.2.1（推荐） / 1.2 | [搜狗版 1.2.1 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2.1/jiqi-cat-sogou-1.2.1.zip) / [原版 1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 1.2.1 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.1.ssf) · [源码](sogou/src/) | [搜狗教程](sogou/使用教程.txt) |
 | QQ 拼音 | Windows | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [源码](qq/src/) | [QQ 教程](qq/使用教程.txt) |
 | 水杉输入法 | Windows | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
-| 微软拼音 | Windows | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) · [源码](microsoft-pinyin/src/) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
+| 微软拼音 | Windows 11 已试用，Win10 待验证 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) · [源码](microsoft-pinyin/src/) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
 | 微信输入法 | Windows | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [源码](wetype/src/) | [微信版教程](wetype/使用教程.txt) |
 | 小狼毫 | Windows | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [试用程序](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 源码](weasel/src/) | [小狼毫教程](weasel/使用说明.txt) |
 | Fcitx5 | Linux | 1.0 | [Fcitx5 tar.gz](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.tar.gz) / [ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.zip) | [Fcitx5 皮肤目录](fcitx5/theme/jiqi-cat) · [源码补丁](fcitx5/patch/) | [Fcitx5 说明与教程](fcitx5/README.md) |

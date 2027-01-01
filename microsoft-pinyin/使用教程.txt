@@ -2,6 +2,9 @@
 
 这是独立的托盘程序。它根据系统浮窗的边界和显示状态，在横排候选栏两侧绘制猫头和尾巴，不读取候选文字。程序运行时才有动画。
 
+Windows 10 兼容性待验证。若没有「文本输入」入口，请跳过第 4 步。背景设置与候选栏识别相互独立。
+测试招募 https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/tree/main/microsoft-pinyin/diagnostic
+
 初次使用
 1. 把 jiqi-cat-microsoft-pinyin-0.12.zip 解压到准备长期保留的文件夹。若已运行旧版，请先右键旧版托盘图标，选择「退出星眠」，无需取消勾选。旧版运行时双击新版不会切换版本。
 2. 双击 StarCat.exe。手动启动时，提示窗会一直保留到你点击「关闭」或右上角 ×。关闭提示窗后程序继续运行。
