@@ -35,4 +35,20 @@ static class Login {
    pref.SetValue("LoginConfigured",1,RegistryValueKind.DWord);
   }
  }
+ // 0=自动（微信等光标跟随输入框），1=始终防挡上方拼音，2=关闭（经典居中）
+ public static int GetAvoidTopMode(){
+  try{
+   using(var pref=Registry.CurrentUser.OpenSubKey(Pref)){
+    object v=pref==null?null:pref.GetValue("AvoidTopMode");
+    if(v is int){int n=(int)v;if(n>=0&&n<=2)return n;}
+   }
+  }catch{}
+  return 0;
+ }
+ public static void SetAvoidTopMode(int mode){
+  try{
+   using(var pref=Registry.CurrentUser.CreateSubKey(Pref))
+    pref.SetValue("AvoidTopMode",mode,RegistryValueKind.DWord);
+  }catch{}
+ }
 }

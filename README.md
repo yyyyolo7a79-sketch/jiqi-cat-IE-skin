@@ -35,7 +35,7 @@
 ## 📦 下载
 
 > [!IMPORTANT]
-> **招募 Windows 10 微软拼音测试者** · 如果能预览动画、打字却没有猫条，请用 [独立诊断工具](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-probe-v1.0/jiqi-cat-pinyin-probe-1.0.zip) 测试约 15 秒。[测试步骤、隐私说明和反馈入口](microsoft-pinyin/diagnostic/)。工具不会开启自启或自动上传。0.12 尚未确认 Win10 兼容，找不到「文本输入」时可跳过背景设置。
+> **招募 Windows 10 微软拼音测试者** · 0.13 已加入 Win10（新版紧凑与传统/兼容模式）候选窗适配，欢迎实测；如果仍能预览动画、打字却没有猫条，请用 [独立诊断工具](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-probe-v1.0/jiqi-cat-pinyin-probe-1.0.zip) 测试约 15 秒。[测试步骤、隐私说明和反馈入口](microsoft-pinyin/diagnostic/)。工具不会开启自启或自动上传，找不到「文本输入」时可跳过背景设置。
 
 > [!NOTE]
 > **微信输入法版和微软拼音版的动画由独立外挂程序绘制，需要在后台运行。** 两版首次运行默认开启「登录时自动启动」。手动双击时，提示窗与托盘菜单共用同一个自启开关，取消后会记住选择。关闭提示窗后动画继续运行，启用自启后，下次登录时静默启动。
@@ -48,7 +48,7 @@
 | QQ 拼音 | Windows | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [源码](qq/src/) | [QQ 教程](qq/使用教程.txt) |
 | 百度拼音 | Windows | 1.6 | [百度版 1.6 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/baidu-v1.6/jiqi-cat-baidu-1.6.zip) | [百度 1.6 .bps](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/baidu/极其猫条·星眠%201.6.bps) · [源码](baidu/src/) | [百度教程](baidu/使用教程.txt) |
 | 水杉输入法 | Windows | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
-| 微软拼音 | Windows 11 已试用，Win10 待验证 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) · [源码](microsoft-pinyin/src/) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
+| 微软拼音 | Windows 11 已试用，Win10 适配待复测 | 0.13 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.13/jiqi-cat-microsoft-pinyin-0.13.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) · [源码](microsoft-pinyin/src/) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
 | 微信输入法 | Windows | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [源码](wetype/src/) | [微信版教程](wetype/使用教程.txt) |
 | 小狼毫 | Windows | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [试用程序](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 源码](weasel/src/) | [小狼毫教程](weasel/使用说明.txt) |
 | Fcitx5 | Linux | 1.0 | [Fcitx5 tar.gz](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.tar.gz) / [ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.zip) | [Fcitx5 皮肤目录](fcitx5/theme/jiqi-cat) · [源码补丁](fcitx5/patch/) | [Fcitx5 说明与教程](fcitx5/README.md) |
@@ -126,9 +126,9 @@ Windows 百度拼音输入法原生 `.bps` 动态皮肤（无需外挂常驻程�
 
 ![微软拼音横排候选栏，左侧猫头眨眼，右侧尾巴轻摆](microsoft-pinyin/preview.gif)
 
-[下载微软拼音 0.12](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip)，解压后运行 **StarCat.exe**。它在托盘运行，打字时自动跟随候选栏，无需输入特定词。右键猫头可调整肚皮厚度、暂停、退出，或修改自启设置。
+[下载微软拼音 0.13](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.13/jiqi-cat-microsoft-pinyin-0.13.zip)，解压后运行 **StarCat.exe**。它在托盘运行，打字时通过系统窗口事件实时跟随候选栏（减少收起残影与拖尾），无需输入特定词。右键猫头可调整肚皮厚度、开启「防挡上方拼音」半透明透视（适配微信 4.x 等光标跟随输入框）、暂停、退出或修改自启设置。
 
-要获得图中的奶白色肚皮，请在「设置 → 个性化 → 文本输入」里把自定义主题背景换成包内的 **星眠肚皮.jpg**。程序只绘制外围装饰，文字和点击区域由系统控制。
+0.13 新增 Windows 10（新版紧凑候选窗与传统/兼容模式）适配与左贴边头部旋转探头修复。要获得图中的奶白色肚皮，请在「设置 → 个性化 → 文本输入」里把自定义主题背景换成包内的 **星眠肚皮.jpg**（Win10 无该入口可直接跳过）。程序只绘制外围装饰，文字和点击区域由系统控制。
 
 已在 Windows 11 25H2 横排候选栏上试用。系统版本、缩放和贴边位置可能影响跟随效果。程序未签名，校验值见发布页。[安装和卸载说明](microsoft-pinyin/使用教程.txt)
 

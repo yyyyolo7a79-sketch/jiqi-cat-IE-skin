@@ -13,7 +13,7 @@ sealed class Notice:Form {
  }
  public Notice(bool already,ToolStripMenuItem start){
   source=start;
-  Text="星眠 0.12";
+  Text="星眠 0.13";
   FormBorderStyle=FormBorderStyle.FixedDialog;
   ShowInTaskbar=false;TopMost=false;MinimizeBox=MaximizeBox=false;
   StartPosition=FormStartPosition.CenterScreen;
