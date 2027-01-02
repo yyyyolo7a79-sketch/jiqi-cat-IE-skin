@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<UI version="1.0">
+    <CStatusWin alphaValue="255" autoAlign="false" autoAlignType="0" enable="true" name="StatusWin" position="0,0" rect="0,0,158,56" size="158,56" supportRgn="false" unseen="false" zOrder="0">
+        <Properties>
+            <bkground>
+                <CBDImage drawStyle="0" file="\toolbar_background.png" stretchArea="76,20,82,34" />
+            </bkground>
+        </Properties>
+        <Children>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnLogo" position="0,0" rect="0,0,66,51" size="66,51" supportRgn="false" unseen="false" zOrder="1">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\BtnLogo_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\BtnLogo_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\BtnLogo_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="71,16" autoAlignType="0" enable="true" isDefImg="false" name="BtnCn" position="71,16" rect="71,16,95,40" size="24,24" supportRgn="false" unseen="false" zOrder="2">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\english_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <downImg2>
+                        <CBDImage drawStyle="0" file="\chinese_click.png" stretchArea="5,5,18,18" />
+                    </downImg2>
+                    <downImg3>
+                        <CBDImage drawStyle="0" file="\capslock_click.png" stretchArea="5,5,18,18" />
+                    </downImg3>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\english_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <normalImg2>
+                        <CBDImage drawStyle="0" file="\chinese_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg2>
+                    <normalImg3>
+                        <CBDImage drawStyle="0" file="\capslock_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg3>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\english_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                    <overImg2>
+                        <CBDImage drawStyle="0" file="\chinese_hover.png" stretchArea="5,5,18,18" />
+                    </overImg2>
+                    <overImg3>
+                        <CBDImage drawStyle="0" file="\capslock_hover.png" stretchArea="5,5,18,18" />
+                    </overImg3>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnHalf" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="3">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\half_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <downImg2>
+                        <CBDImage drawStyle="0" file="\full_click.png" stretchArea="5,5,18,18" />
+                    </downImg2>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\half_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <normalImg2>
+                        <CBDImage drawStyle="0" file="\full_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg2>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\half_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                    <overImg2>
+                        <CBDImage drawStyle="0" file="\full_hover.png" stretchArea="5,5,18,18" />
+                    </overImg2>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="98,16" autoAlignType="0" enable="true" isDefImg="false" name="BtnSymbol" position="98,16" rect="98,16,122,40" size="24,24" supportRgn="false" unseen="false" zOrder="4">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\cn_punctuation_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <downImg2>
+                        <CBDImage drawStyle="0" file="\en_punctuation_click.png" stretchArea="5,5,18,18" />
+                    </downImg2>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\cn_punctuation_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <normalImg2>
+                        <CBDImage drawStyle="0" file="\en_punctuation_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg2>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\cn_punctuation_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                    <overImg2>
+                        <CBDImage drawStyle="0" file="\en_punctuation_hover.png" stretchArea="5,5,18,18" />
+                    </overImg2>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnSoftkbd" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="5">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\softkbd_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\softkbd_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\softkbd_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnSCTC" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="7">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\sc_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <downImg2>
+                        <CBDImage drawStyle="0" file="\tc_click.png" stretchArea="5,5,18,18" />
+                    </downImg2>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\sc_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <normalImg2>
+                        <CBDImage drawStyle="0" file="\tc_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg2>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\sc_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                    <overImg2>
+                        <CBDImage drawStyle="0" file="\tc_hover.png" stretchArea="5,5,18,18" />
+                    </overImg2>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnHandInput" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="11">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\handinput_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\handinput_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\handinput_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnShuangPin" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="6">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\quanpin_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <downImg2>
+                        <CBDImage drawStyle="0" file="\shuangpin_click.png" stretchArea="5,5,18,18" />
+                    </downImg2>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\quanpin_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <normalImg2>
+                        <CBDImage drawStyle="0" file="\shuangpin_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg2>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\quanpin_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                    <overImg2>
+                        <CBDImage drawStyle="0" file="\shuangpin_hover.png" stretchArea="5,5,18,18" />
+                    </overImg2>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnLogin" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="8">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\logout_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <downImg2>
+                        <CBDImage drawStyle="0" file="\login_click.png" stretchArea="5,5,18,18" />
+                    </downImg2>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\logout_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <normalImg2>
+                        <CBDImage drawStyle="0" file="\login_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg2>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\logout_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                    <overImg2>
+                        <CBDImage drawStyle="0" file="\login_hover.png" stretchArea="5,5,18,18" />
+                    </overImg2>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnSkinBox" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="10">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\skinbox_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\skinbox_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\skinbox_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnScreenShot" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="12">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\screenshot_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\screenshot_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\screenshot_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnSpeechInput" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" toolText="语音输入(${HOTKEY})" unseen="true" zOrder="13">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\speech_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\speech_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\speech_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="125,16" autoAlignType="0" enable="true" isDefImg="false" name="BtnSetting" position="125,16" rect="125,16,149,40" size="24,24" supportRgn="false" unseen="false" zOrder="9">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\setting_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\setting_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\setting_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnExpression" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" toolText="图片表情" unseen="true" zOrder="16">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\BtnExp_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\BtnExp_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\BtnExp_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnClipboard" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" toolText="一键发图到贴吧" unseen="true" zOrder="14">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\BtnClip_click.png" stretchArea="5,5,18,18" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\BtnClip_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg>
+                    <normalImg2>
+                        <CBDImage drawStyle="0" file="\BtnClipA_normal.png" stretchArea="5,5,18,18" />
+                    </normalImg2>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\BtnClip_hover.png" stretchArea="5,5,18,18" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="0,0" autoAlignType="0" enable="true" isDefImg="false" name="BtnSearch" position="0,0" rect="0,0,24,24" size="24,24" supportRgn="false" unseen="true" zOrder="0" />
+        </Children>
+    </CStatusWin>
+</UI>

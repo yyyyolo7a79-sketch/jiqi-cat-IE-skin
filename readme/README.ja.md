@@ -19,7 +19,7 @@
 [![ダウンロード数](https://img.shields.io/github/downloads/yyyyolo7a79-sketch/jiqi-cat-IE-skin/total?label=%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89&color=2ea44f)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 [![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
 [![対応OS](https://img.shields.io/badge/%E5%AF%BE%E5%BF%9COS-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-ダウンロード)
-[![対応IME](https://img.shields.io/badge/%E5%AF%BE%E5%BF%9CIME-7%20%E7%A8%AE-5398d6)](#-ダウンロード)
+[![対応IME](https://img.shields.io/badge/%E5%AF%BE%E5%BF%9CIME-8%20%E7%A8%AE-5398d6)](#-ダウンロード)
 [![リリース](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
 [ダウンロード](#-ダウンロード) · [ディレクトリ構成](#-ディレクトリ構成) · [プレビュー](#-プレビューと各バージョン案内) · [貢献者](#-contributors) · [Star 推移](#-star-推移)
@@ -30,7 +30,7 @@
   <img src="../sogou/preview/preview.gif" alt="极其猫条 · 星眠軽揺 横書きアニメーションプレビュー">
 </p>
 
-横書き候補ウィンドウの左側に猫の顔、右側に揺れるしっぽを配置し、お腹の上に変換候補が並ぶデザインです。Sogou（搜狗）、QQ 拼音、水杉入力法（MSIME）、Microsoft Pinyin、WeType（微信入力法）、Rime Weasel（小狼毫）、Linux Fcitx5 に対応し、各版のビルド用ソースコードと実行ファイルも収録しています。
+横書き候補ウィンドウの左側に猫の顔、右側に揺れるしっぽを配置し、お腹の上に変換候補が並ぶデザインです。Sogou（搜狗）、QQ 拼音、百度拼音（Baidu）、水杉入力法（MSIME）、Microsoft Pinyin、WeType（微信入力法）、Rime Weasel（小狼毫）、Linux Fcitx5 に対応し、各版のビルド用ソースコードと実行ファイルも収録しています。
 
 ## 📦 ダウンロード
 
@@ -41,6 +41,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 搜狗拼音 (Sogou) | Windows | 1.2.1（推奨） / 1.2 | [Sogou 1.2.1 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2.1/jiqi-cat-sogou-1.2.1.zip) / [旧版 1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [1.2.1 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.1.ssf) · [ソース](../sogou/src/) | [手順書 (中)](../sogou/使用教程.txt) |
 | QQ 拼音 | Windows | 1.9.1 | [QQ ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [.qpys スキン](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [ソース](../qq/src/) | [手順書 (中)](../qq/使用教程.txt) |
+| 百度拼音 (Baidu) | Windows | 1.6 | [Baidu 1.6 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/baidu-v1.6/jiqi-cat-baidu-1.6.zip) | [1.6 .bps スキン](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/baidu/极其猫条·星眠%201.6.bps) · [ソース](../baidu/src/) | [手順書 (中)](../baidu/使用教程.txt) |
 | 水杉入力法 (MSIME) | Windows | v1.3.1 / v1.2.0 | [0.9.0 2種 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) / [旧版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [スキンフォルダ](../msime/skins) | [水杉ガイド](../msime/README.md) |
 | Microsoft Pinyin | Windows | 0.12 | [MS Pinyin ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [背景画像](../microsoft-pinyin/星眠肚皮.jpg) · [ソース](../microsoft-pinyin/src/) | [手順書 (中)](../microsoft-pinyin/使用教程.txt) |
 | WeType (微信入力法) | Windows | 0.7 | [WeType ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [ソース](../wetype/src/) | [手順書 (中)](../wetype/使用教程.txt) |
@@ -53,6 +54,7 @@
 | --- | --- |
 | [`sogou/`](../sogou/) | Windows 搜狗拼音スキン（`.ssf`）、手順書、プレビュー、生成スクリプト（`src/`） |
 | [`qq/`](../qq/) | Windows QQ 拼音スキン（`.qpys`）、手順書、プレビュー、ビルド用素材・スクリプト（`src/`） |
+| [`baidu/`](../baidu/) | Windows 百度拼音ネイティブスキン（`.bps`）、手順書、プレビュー、完結型ビルドソース・素材（`src/`） |
 | [`microsoft-pinyin/`](../microsoft-pinyin/) | Windows Microsoft Pinyin オーバーレイ（`StarCat.exe`）、C# ソース（`src/`）、背景画像、プレビュー |
 | [`weasel/`](../weasel/) | Rime Weasel 0.18.0 GPL v3 ネイティブ描画 TSF ソース（`src/`）、導入/復元スクリプト（`scripts/`）、試用実行ファイル |
 | [`wetype/`](../wetype/) | Windows WeType オーバーレイ（`StarCatWeType.exe`）、C# ソース（`src/`）、プレビュー |
@@ -66,6 +68,11 @@
 
 ### QQ 拼音 · 星眠
 ![QQ 拼音横書きプレビュー](../qq/preview/qq.gif)
+
+### 百度拼音 · 星眠（ネイティブアニメ版）
+![百度拼音横書きアニメーションプレビュー](../baidu/preview/preview.gif)
+
+常駐ツール不要の Windows 百度拼音ネイティブ `.bps` アニメーションスキン（百度拼音 6.2.1.16・150% DPI で実機確認済み）。3 層ネイティブ構成により 64 フレーム / 5.12 秒のまばたき・しっぽ揺れを保ったまま、`v`/`vv` の 9 行展開でも文字被り・引き伸ばし崩れなく全体をしっかり包み込みます。縦書き専用レイアウトも同梱。
 
 ### 小狼毫（Rime Weasel）· ネイティブアニメ版
 ![小狼毫ネイティブ描画プレビュー](../weasel/preview.png)
@@ -92,7 +99,7 @@ Windows x64 の小狼毫 0.18.0 専用（GPL v3）。常駐アプリ不要で候
 
 ## 🤝 Contributors
 
-- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作・メンテナンス（Sogou / QQ / Rime Weasel 改変版 / Microsoft Pinyin・WeType オーバーレイ）
+- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作・メンテナンス（Sogou / QQ / Baidu / Rime Weasel 改変版 / Microsoft Pinyin・WeType オーバーレイ）
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉入力法移植版（[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1), [#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× HD 2.5D 60fps パッチ・高精細 APNG 素材、[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）
 - [@runrun9494](https://github.com/runrun9494)（Bilibili: 化了） — Windows 搜狗拼音 v1.2.1 オッドアイ修正・5秒まばたき＆まつ毛/しっぽ細部調整（[#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4)）

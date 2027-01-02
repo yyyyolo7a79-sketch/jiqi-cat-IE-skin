@@ -19,7 +19,7 @@
 [![下载量](https://img.shields.io/github/downloads/yyyyolo7a79-sketch/jiqi-cat-IE-skin/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=2ea44f)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 [![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-下载)
-[![支持输入法](https://img.shields.io/badge/%E8%BE%93%E5%85%A5%E6%B3%95-7%20%E6%AC%BE-5398d6)](#-下载)
+[![支持输入法](https://img.shields.io/badge/%E8%BE%93%E5%85%A5%E6%B3%95-8%20%E6%AC%BE-5398d6)](#-下载)
 [![全部发布](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=%E5%8F%91%E5%B8%83%E9%A1%B5&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
 [下载](#-下载) · [目录结构](#-目录结构) · [效果预览](#-效果预览与各版本说明) · [贡献者](#-contributors) · [Star 趋势](#-star-趋势)
@@ -30,7 +30,7 @@
   <img src="sogou/preview/preview.gif" alt="极其猫条 · 星眠轻摇 横排动态预览，猫头在左、尾巴在右，候选词排在猫肚皮上">
 </p>
 
-横排时，猫头在左，尾巴在右，候选词排在猫肚皮上。已覆盖搜狗拼音、QQ 拼音、水杉输入法、微软拼音、微信输入法、小狼毫（Rime Weasel）以及 Linux Fcitx5，仓库内同时提供对应版本的构建源码与可执行程序。
+横排时，猫头在左，尾巴在右，候选词排在猫肚皮上。已覆盖搜狗拼音、QQ 拼音、百度拼音、水杉输入法、微软拼音、微信输入法、小狼毫（Rime Weasel）以及 Linux Fcitx5，仓库内同时提供对应版本的构建源码与可执行程序。
 
 ## 📦 下载
 
@@ -46,13 +46,14 @@
 | --- | --- | --- | --- | --- | --- |
 | 搜狗拼音 | Windows | 1.2.1（推荐） / 1.2 | [搜狗版 1.2.1 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2.1/jiqi-cat-sogou-1.2.1.zip) / [原版 1.2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/v1.2/jiqi-cat-sogou-1.2.zip) | [搜狗 1.2.1 .ssf](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/sogou/极其猫条·星眠轻摇%201.2.1.ssf) · [源码](sogou/src/) | [搜狗教程](sogou/使用教程.txt) |
 | QQ 拼音 | Windows | 1.9.1 | [QQ 版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/qq-v1.9.1/jiqi-cat-qq-1.9.1.zip) | [QQ .qpys](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/qq/极其猫条·星眠%201.9.1.qpys) · [源码](qq/src/) | [QQ 教程](qq/使用教程.txt) |
+| 百度拼音 | Windows | 1.6 | [百度版 1.6 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/baidu-v1.6/jiqi-cat-baidu-1.6.zip) | [百度 1.6 .bps](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/baidu/极其猫条·星眠%201.6.bps) · [源码](baidu/src/) | [百度教程](baidu/使用教程.txt) |
 | 水杉输入法 | Windows | v1.3.1 / v1.2.0 | [0.9.0 双款 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.1/jiqi-cat-msime-1.3.1-windows.zip) / [旧版合一 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/msime-v1.3.0/jiqi-cat-msime-1.2.0-windows-legacy.zip) | [皮肤目录](msime/skins) | [水杉说明与教程](msime/README.md) |
 | 微软拼音 | Windows 11 已试用，Win10 待验证 | 0.12 | [微软拼音 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/microsoft-pinyin-v0.12/jiqi-cat-microsoft-pinyin-0.12.zip) | [StarCat.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/microsoft-pinyin/StarCat.exe) · [肚皮背景](microsoft-pinyin/星眠肚皮.jpg) · [源码](microsoft-pinyin/src/) | [微软拼音教程](microsoft-pinyin/使用教程.txt) |
 | 微信输入法 | Windows | 0.7 | [微信版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/wetype-v0.7/jiqi-cat-wetype-0.7.zip) | [StarCatWeType.exe](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/wetype/StarCatWeType.exe) · [源码](wetype/src/) | [微信版教程](wetype/使用教程.txt) |
 | 小狼毫 | Windows | 1.0 | [小狼毫版 ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/weasel-v1.0/jiqi-cat-weasel-1.0.zip) | [试用程序](https://raw.githubusercontent.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/main/weasel/星眠小狼毫试用.exe) · [TSF 源码](weasel/src/) | [小狼毫教程](weasel/使用说明.txt) |
 | Fcitx5 | Linux | 1.0 | [Fcitx5 tar.gz](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.tar.gz) / [ZIP](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases/download/fcitx5-v1.0/jiqi-cat-fcitx5-1.0.zip) | [Fcitx5 皮肤目录](fcitx5/theme/jiqi-cat) · [源码补丁](fcitx5/patch/) | [Fcitx5 说明与教程](fcitx5/README.md) |
 
-搜狗拼音和 QQ 拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
+搜狗拼音、QQ 拼音和百度拼音下载 ZIP 后先解压，双击对应的皮肤文件按提示启用；水杉输入法需解压后将皮肤文件夹复制到水杉外部皮肤目录，详见[水杉安装说明](msime/README.md)。打开记事本，切换到中文输入，键入 `jiqi`，先别按空格，就能看到候选框。
 
 > [!TIP]
 > **升级微软或微信版**时，请先右键旧版托盘猫头，选择「退出星眠」，再把新版解压到原目录。如果要换目录，请先在旧版取消自启，换目录后按需重新勾选。
@@ -65,6 +66,7 @@
 | --- | --- |
 | [`sogou/`](sogou/) | Windows 搜狗拼音皮肤（`.ssf`）、使用教程、预览图与生成脚本（`src/`） |
 | [`qq/`](qq/) | Windows QQ 拼音皮肤（`.qpys`）、使用教程、预览图与生成脚本/素材（`src/`） |
+| [`baidu/`](baidu/) | Windows 百度拼音原生皮肤（`.bps`）、使用教程、预览图与自包含生成脚本/模板（`src/`） |
 | [`microsoft-pinyin/`](microsoft-pinyin/) | Windows 微软拼音外挂程序（`StarCat.exe`）、完整 C# 源码（`src/`）、纯色背景、使用教程与预览图 |
 | [`weasel/`](weasel/) | Windows 小狼毫原生动画版 GPL v3 组件源码（`src/`）、安装/还原脚本（`scripts/`）、候选窗试用程序（`星眠小狼毫试用.exe`）、说明与预览图 |
 | [`wetype/`](wetype/) | Windows 微信输入法外挂程序（`StarCatWeType.exe`）、完整 C# 源码（`src/`）、使用教程与动画预览 |
@@ -96,6 +98,19 @@
 右键 QQ 拼音状态栏，打开「属性设置」→「外观」，选择「横排」，取消勾选「单行模式」，点击「应用」。**可以保留「多行候选」**。
 
 1.9.1 将猫头固定在左侧底图，避免展开多行时与尾巴重叠。猫头不眨眼、不摇动，右侧尾巴和星光保留动画。勾选「单行模式」可切回静态布局。
+
+### 百度拼音 · 星眠（原生动画版）
+
+![百度拼音横排动画预览，猫头轻摇、眨眼、动耳，后脚与尾巴连体摆动](baidu/preview/preview.gif)
+
+Windows 百度拼音输入法原生 `.bps` 动态皮肤（无需外挂常驻程序，双击安装即可启用，已在百度拼音 6.2.1.16 及 150% 高 DPI 下实机验证）。采用三层原生分离架构（九宫格闭合肚皮 + 左上猫头动画层 + 右下后脚垂尾连体动画层）：普通横排完整还原 64 帧 / 5.12 秒异瞳眨眼与轻摇动画；输入 `v` / `vv` 展开 9 行候选列表时发丝不挡字、无拉丝，全部 9 个候选项完整包裹在浅粉底内；同时提供独立竖排猫头探出布局。
+
+<details>
+<summary>查看百度拼音状态栏、普通横排、vv 九行展开与独立竖排布局</summary>
+
+![百度拼音状态栏、普通横排、vv 九行展开与独立竖排布局](baidu/preview/check.png)
+
+</details>
 
 ### 小狼毫 · 星眠（原生动画版）
 
@@ -153,7 +168,7 @@
 
 感谢所有为本项目提供制作、移植与支持的贡献者：
 
-- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音皮肤、小狼毫定制版及微软拼音、微信输入法动态装饰）
+- [@yyyyolo7a79-sketch](https://github.com/yyyyolo7a79-sketch) — 原作与维护（Windows 搜狗拼音、QQ 拼音、百度拼音原生皮肤、小狼毫定制版及微软拼音、微信输入法动态装饰）
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)、[#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、60fps 动态 `classicui` 补丁与可复用高清 APNG 素材，[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）
 - [@runrun9494](https://github.com/runrun9494)（B站：化了） — Windows 搜狗拼音 v1.2.1 异瞳方向修复、真眉毛与 5 秒顺滑眨眼动画及细节精修（[#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4)）

@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<UI version="1.0">
+    <CCandidateWin CandSpace="-1,4" LeftRightSpace="1,1" alphaValue="255" autoAlign="false" autoAlignType="0" clrCand="85,65,128,255" clrCaret="173,56,121,255" clrCloudCand="122,91,153,255" clrCloudIndex="122,91,153,255" clrComp="67,40,84,255" clrHalf="108,78,141,255" clrHilightCand="173,56,121,255" clrHilightIndex="173,56,121,255" clrIndex="116,86,149,255" clrTip="129,139,161,0" compMargin="115,33,62,3" compMarginH="115,33,62,3" compMarginV="115,33,62,3" enable="true" fontCand="微软雅黑,16,0" fontComp="微软雅黑,16,0" hotSpotH="0,0" hotSpotV="0,0" interval="12" keepCandSpace="true" marginH="115,3,61,62" marginV="115,3,61,66" name="CandidateWin" position="0,0" rect="0,0,242,263" size="242,263" stretchWithFont="0" supportRgn="false" unseen="false" zOrder="0">
+        <Properties>
+            <bkground>
+                <CBDImage drawStyle="1" file="\main_backgroundV.png" stretchArea="123,145,170,201" />
+            </bkground>
+            <bkgroundH>
+                <CBDImage drawStyle="1" file="\main_backgroundH.png" stretchArea="158,89,335,93" />
+            </bkgroundH>
+            <bkgroundV>
+                <CBDImage drawStyle="1" file="\main_backgroundV.png" stretchArea="123,145,170,201" />
+            </bkgroundV>
+        </Properties>
+        <Children>
+            <CBDButton alphaValue="255" autoAlign="true" autoAlignOffset="-12,8" autoAlignType="2" enable="true" isDefImg="false" margin="318,3,5,31" name="H_BtnSearch" position="182,8" rect="182,8,200,26" size="18,18" supportRgn="false" toolText="百度一下(Ctrl+Shift+S)" unseen="true" zOrder="0">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\baidu_h_down.png" stretchArea="4,4,13,13" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\baidu_h_normal.png" stretchArea="4,4,13,13" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\baidu_h_hover.png" stretchArea="4,4,13,13" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="true" autoAlignOffset="-12,8" autoAlignType="2" enable="true" isDefImg="false" margin="318,3,5,31" name="V_BtnSearch" position="182,8" rect="182,8,200,26" size="18,18" supportRgn="false" toolText="百度一下(Ctrl+Shift+S)" unseen="true" zOrder="0">
+                <Properties>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\baidu_v_down.png" stretchArea="4,4,13,13" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\baidu_v_normal.png" stretchArea="4,4,13,13" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\baidu_v_hover.png" stretchArea="4,4,13,13" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="326,63" autoAlignType="0" enable="false" isDefImg="false" margin="0,0,78,63" name="H_BtnLeft" position="346,62" rect="346,62,362,80" size="16,18" supportRgn="false" toolText="上一页" unseen="false" zOrder="100">
+                <Properties>
+                    <disableImg>
+                        <CBDImage drawStyle="0" file="\left_h_disable.png" stretchArea="1,2,4,7" />
+                    </disableImg>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\left_h_down.png" stretchArea="1,2,4,7" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\left_h_normal.png" stretchArea="1,2,4,7" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\left_h_hover.png" stretchArea="1,2,4,7" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="115,179" autoAlignType="0" enable="false" isDefImg="false" margin="0,0,78,66" name="V_BtnLeft" position="115,179" rect="115,179,131,197" size="16,18" supportRgn="false" toolText="上一页" unseen="false" zOrder="100">
+                <Properties>
+                    <disableImg>
+                        <CBDImage drawStyle="0" file="\left_v_disable.png" stretchArea="1,2,4,7" />
+                    </disableImg>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\left_v_down.png" stretchArea="1,2,4,7" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\left_v_normal.png" stretchArea="1,2,4,7" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\left_v_hover.png" stretchArea="1,2,4,7" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="343,63" autoAlignType="0" enable="true" isDefImg="false" margin="0,0,61,63" name="H_BtnRight" position="363,62" rect="363,62,379,80" size="16,18" supportRgn="false" toolText="下一页" unseen="false" zOrder="100">
+                <Properties>
+                    <disableImg>
+                        <CBDImage drawStyle="0" file="\right_h_disable.png" stretchArea="1,2,4,7" />
+                    </disableImg>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\right_h_down.png" stretchArea="1,2,4,7" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\right_h_normal.png" stretchArea="1,2,4,7" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\right_h_hover.png" stretchArea="1,2,4,7" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignOffset="132,179" autoAlignType="0" enable="true" isDefImg="false" margin="0,0,61,66" name="V_BtnRight" position="132,179" rect="132,179,148,197" size="16,18" supportRgn="false" toolText="下一页" unseen="false" zOrder="100">
+                <Properties>
+                    <disableImg>
+                        <CBDImage drawStyle="0" file="\right_v_disable.png" stretchArea="1,2,4,7" />
+                    </disableImg>
+                    <downImg>
+                        <CBDImage drawStyle="0" file="\right_v_down.png" stretchArea="1,2,4,7" />
+                    </downImg>
+                    <normalImg>
+                        <CBDImage drawStyle="0" file="\right_v_normal.png" stretchArea="1,2,4,7" />
+                    </normalImg>
+                    <overImg>
+                        <CBDImage drawStyle="0" file="\right_v_hover.png" stretchArea="1,2,4,7" />
+                    </overImg>
+                </Properties>
+            </CBDButton>
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignType="0" disableColor="0,0,0,255" downColor="227,229,232,255" enable="true" isDefImg="true" margin="1,0,1,0" name="H_BtnLine" normalColor="227,229,232,255" overColor="227,229,232,255" position="1,33" rect="1,33,275,34" size="274,1" supportRgn="false" unseen="true" zOrder="0" />
+            <CBDButton alphaValue="255" autoAlign="false" autoAlignType="0" disableColor="0,0,0,255" downColor="227,229,232,255" enable="true" isDefImg="true" margin="1,0,1,0" name="V_BtnLine" normalColor="227,229,232,255" overColor="227,229,232,255" position="1,33" rect="1,33,136,34" size="135,1" supportRgn="false" unseen="true" zOrder="0" />
+        </Children>
+    </CCandidateWin>
+</UI>
