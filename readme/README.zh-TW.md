@@ -20,6 +20,8 @@
 [![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-下載)
 [![支援輸入法](https://img.shields.io/badge/%E8%BC%B8%E5%85%A5%E6%B3%95-8%20%E6%AC%BE-5398d6)](#-下載)
+[![程式碼授權](https://img.shields.io/badge/%E7%A8%8B%E5%BC%8F%E7%A2%BC-MIT-blue)](../LICENSE)
+[![美術素材](https://img.shields.io/badge/%E7%BE%8E%E8%A1%93%E7%B4%A0%E6%9D%90-%E9%9D%9E%E5%95%86%E7%94%A8%E5%90%8C%E4%BA%BA%E5%85%B1%E4%BA%AB-9b7fd4)](../LICENSE-ASSETS.md)
 [![全部發佈](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=%E7%99%BC%E4%BD%88%E9%A0%81&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
 [下載](#-下載) · [目錄結構](#-目錄結構) · [效果預覽](#-效果預覽與各版本說明) · [貢獻者](#-contributors) · [Star 趨勢](#-star-趨勢)
@@ -144,6 +146,14 @@ Windows 百度拼音輸入法原生 `.bps` 動態皮膚（無需背景外掛程�
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉輸入法移植版（0.9.0 雙款皮膚與舊版橫直排合一皮膚，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)、[#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重製、60fps 動態 `classicui` 修補程式與可複用高清 APNG 素材，[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）
 - [@runrun9494](https://github.com/runrun9494)（B站：化了） — Windows 搜狗拼音 v1.2.1 異瞳方向修復、真眉毛與 5 秒順滑眨眼及細節精修（[#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4)）
+
+## 🔗 社群聯動與友情連結
+
+- [**AI-Girls-DeskKit**](https://github.com/JuryBu/AI-Girls-DeskKit)（by [@JuryBu](https://github.com/JuryBu)）— 純非商業開源 AI 娘 Windows 零遮擋桌搭套裝（含自繪 Gemini 貓娘 / GPT 白龍娘動態游標與微軟拼音動態掛件）。
+
+## 📄 開源協議與版權聲明
+
+詳見 [`LICENSE`](../LICENSE) 與 [`LICENSE-ASSETS.md`](../LICENSE-ASSETS.md)：自研原始碼與腳本採 **MIT** 授權；`weasel/` 沿用 **GNU GPL v3**，`fcitx5/patch/` 沿用上游許可；Gemini 貓娘角色原設歸屬畫師 **ZipZipPipe（胖次狐）**（[B站主頁](https://space.bilibili.com/4168597)），本倉貓條素材與含素材成品不在 MIT 範圍內，僅供免費非商業個人使用與社群同人共享，嚴禁商用。
 
 ## ⭐ Star 趨勢
 

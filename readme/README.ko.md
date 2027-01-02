@@ -20,6 +20,8 @@
 [![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
 [![플랫폼](https://img.shields.io/badge/%ED%94%8C%EB%9E%AB%ED%8F%BC-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-다운로드)
 [![지원 입력기](https://img.shields.io/badge/%EC%A7%80%EC%9B%90%20%EC%9E%85%EB%A0%A5%EA%B8%B0-8%EC%A2%85-5398d6)](#-다운로드)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-blue)](../LICENSE)
+[![Assets: Non-Commercial](https://img.shields.io/badge/Assets-Non--Commercial-9b7fd4)](../LICENSE-ASSETS.md)
 [![릴리스](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=%EB%A6%B4%EB%A6%AC%EC%8A%A4&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
 [다운로드](#-다운로드) · [디렉터리 구조](#-디렉터리-구조) · [미리보기](#-미리보기-및-버전-안내) · [기여자](#-contributors) · [Star 추이](#-star-추이)
@@ -103,6 +105,14 @@ Windows x64 Weasel 0.18.0 전용(GPL v3). 상주 오버레이 없이 후보창�
 - [@Muou2023](https://github.com/Muou2023) — Windows 수삼 입력기 포팅 ([#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1), [#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2))
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 포팅 (2× HD 2.5D 60fps 패치 및 고해상도 APNG 에셋, [#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3))
 - [@runrun9494](https://github.com/runrun9494) (Bilibili: 化了) — Windows 소고우 병음 v1.2.1 오드아이 수정, 5초 눈깜빡임/속눈썹 애니메이션 및 꼬리 끝 디테일 개선 ([#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4))
+
+## 🔗 커뮤니티 연계 프로젝트
+
+- [**AI-Girls-DeskKit**](https://github.com/JuryBu/AI-Girls-DeskKit) (by [@JuryBu](https://github.com/JuryBu)) — 비상업 오픈소스 AI 냥 Windows 데스크톱 커스터마이징 키트(Gemini 고양이·GPT 백룡 애니메이션 커서 및 Microsoft 병음 오버레이).
+
+## 📄 라이선스 및 저작권 안내
+
+자세한 내용은 [`LICENSE`](../LICENSE) 및 [`LICENSE-ASSETS.md`](../LICENSE-ASSETS.md)를 참고하세요. 자체 소스 코드와 빌드 스크립트는 **MIT License**, `weasel/`은 **GNU GPL v3**, `fcitx5/patch/`는 업스트림 라이선스를 따릅니다. Gemini 고양이 캐릭터 원안은 **ZipZipPipe(胖次狐)** 님([Bilibili](https://space.bilibili.com/4168597))에게 귀속되며, 아트 에셋과 스킨 패키지는 MIT 대상에서 제외되는 비상업 팬 창작 공유물입니다.
 
 ## ⭐ Star 추이
 

@@ -20,6 +20,8 @@
 [![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-downloads)
 [![IMEs](https://img.shields.io/badge/IMEs-8%20Supported-5398d6)](#-downloads)
+[![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue)](../LICENSE)
+[![Assets: Non-Commercial](https://img.shields.io/badge/Assets-Non--Commercial-9b7fd4)](../LICENSE-ASSETS.md)
 [![Releases](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Releases&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
 [Downloads](#-downloads) · [Structure](#-repository-structure) · [Previews](#-previews--ime-guides) · [Contributors](#-contributors) · [Star History](#-star-history)
@@ -138,6 +140,17 @@ Created by [@MingCongChan](https://github.com/MingCongChan) with 2K HD redraws a
 - [@Muou2023](https://github.com/Muou2023) — Windows Metasequoia IME port (0.9.0 dual skins & legacy unified skin, [#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1), [#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2))
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 port (2× HD 2.5D skeletal rework, 60fps `classicui` patch & reusable HD APNG assets, [#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3))
 - [@runrun9494](https://github.com/runrun9494) (Bilibili: 化了) — Windows Sogou Pinyin v1.2.1 heterochromia fix, smooth 5s blink/eyelash animation & tail-tip cleanup ([#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4))
+
+## 🔗 Community & Related Projects
+
+- [**AI-Girls-DeskKit**](https://github.com/JuryBu/AI-Girls-DeskKit) (by [@JuryBu](https://github.com/JuryBu)) — Non-commercial open-source Windows desktop customization kit featuring original zero-occlusion Gemini cat-girl & GPT white-dragon animated cursors and Microsoft Pinyin overlays.
+
+## 📄 License & Art Attribution
+
+See [`LICENSE`](../LICENSE) and [`LICENSE-ASSETS.md`](../LICENSE-ASSETS.md) for full scope:
+- **Original source code & build scripts**: [MIT License](../LICENSE).
+- **Upstream copyleft derivatives**: `weasel/` remains under **GNU GPL v3**; `fcitx5/patch/` follows upstream Fcitx5 terms.
+- **Character design & art assets (Excluded from MIT)**: The Gemini cat-girl character design originates from artist **ZipZipPipe（胖次狐）** ([Bilibili](https://space.bilibili.com/4168597)). The base long-cat image is a community-circulated fan derivative; all art assets and bundled skins/executables are strictly for free, non-commercial personal use and community collaboration with attribution.
 
 ## ⭐ Star History
 

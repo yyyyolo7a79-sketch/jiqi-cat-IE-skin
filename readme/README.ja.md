@@ -20,6 +20,8 @@
 [![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
 [![対応OS](https://img.shields.io/badge/%E5%AF%BE%E5%BF%9COS-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-ダウンロード)
 [![対応IME](https://img.shields.io/badge/%E5%AF%BE%E5%BF%9CIME-8%20%E7%A8%AE-5398d6)](#-ダウンロード)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-blue)](../LICENSE)
+[![Assets: Non-Commercial](https://img.shields.io/badge/Assets-Non--Commercial-9b7fd4)](../LICENSE-ASSETS.md)
 [![リリース](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
 [ダウンロード](#-ダウンロード) · [ディレクトリ構成](#-ディレクトリ構成) · [プレビュー](#-プレビューと各バージョン案内) · [貢献者](#-contributors) · [Star 推移](#-star-推移)
@@ -103,6 +105,14 @@ Windows x64 の小狼毫 0.18.0 専用（GPL v3）。常駐アプリ不要で候
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉入力法移植版（[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1), [#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× HD 2.5D 60fps パッチ・高精細 APNG 素材、[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）
 - [@runrun9494](https://github.com/runrun9494)（Bilibili: 化了） — Windows 搜狗拼音 v1.2.1 オッドアイ修正・5秒まばたき＆まつ毛/しっぽ細部調整（[#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4)）
+
+## 🔗 関連プロジェクト
+
+- [**AI-Girls-DeskKit**](https://github.com/JuryBu/AI-Girls-DeskKit)（by [@JuryBu](https://github.com/JuryBu)）— 非商用オープンソースの AI 娘 Windows デスクトップ装飾キット（Gemini 猫娘・GPT 白龍娘のゼロ遮蔽アニメカーソル＆Microsoft Pinyin オーバーレイ）。
+
+## 📄 ライセンスと権利表記
+
+詳細は [`LICENSE`](../LICENSE) および [`LICENSE-ASSETS.md`](../LICENSE-ASSETS.md) をご覧ください。独自ソースコード・ビルドスクリプトは **MIT License**、`weasel/` は **GNU GPL v3**、`fcitx5/patch/` は上流ライセンスに従います。Gemini 猫娘のキャラクター原案は **ZipZipPipe（胖次狐）** 氏（[Bilibili](https://space.bilibili.com/4168597)）に帰属し、画像素材および素材同梱パッケージは MIT 対象外・非商用利用限定です。
 
 ## ⭐ Star 推移
 

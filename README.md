@@ -20,9 +20,11 @@
 [![Stars](https://img.shields.io/github/stars/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=Stars&color=ad3879)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/stargazers)
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%C2%B7%20Linux%20(Fcitx5)-7562a4)](#-下载)
 [![支持输入法](https://img.shields.io/badge/%E8%BE%93%E5%85%A5%E6%B3%95-8%20%E6%AC%BE-5398d6)](#-下载)
+[![代码协议](https://img.shields.io/badge/%E4%BB%A3%E7%A0%81%E5%8D%8F%E8%AE%AE-MIT-blue)](LICENSE)
+[![美术素材](https://img.shields.io/badge/%E7%BE%8E%E6%9C%AF%E7%B4%A0%E6%9D%90-%E9%9D%9E%E5%95%86%E7%94%A8%E5%90%8C%E4%BA%BA%E5%85%B1%E4%BA%AB-9b7fd4)](LICENSE-ASSETS.md)
 [![全部发布](https://img.shields.io/github/v/release/yyyyolo7a79-sketch/jiqi-cat-IE-skin?label=%E5%8F%91%E5%B8%83%E9%A1%B5&color=2f80ed)](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/releases)
 
-[下载](#-下载) · [目录结构](#-目录结构) · [效果预览](#-效果预览与各版本说明) · [贡献者](#-contributors) · [Star 趋势](#-star-趋势)
+[下载](#-下载) · [目录结构](#-目录结构) · [效果预览](#-效果预览与各版本说明) · [社区联动](#-社区联动与友情链接) · [许可与版权](#-开源协议与版权声明) · [贡献者](#-contributors) · [Star 趋势](#-star-趋势)
 
 </div>
 
@@ -172,6 +174,18 @@ Windows 百度拼音输入法原生 `.bps` 动态皮肤（无需外挂常驻程�
 - [@Muou2023](https://github.com/Muou2023) — Windows 水杉输入法移植版（0.9.0 双款皮肤与旧版横竖排合一皮肤，[#1](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/1)、[#2](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/2)）
 - [@MingCongChan](https://github.com/MingCongChan) — Linux Fcitx5 移植版（2× 高清 2.5D 骨骼重制、60fps 动态 `classicui` 补丁与可复用高清 APNG 素材，[#3](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/3)）
 - [@runrun9494](https://github.com/runrun9494)（B站：化了） — Windows 搜狗拼音 v1.2.1 异瞳方向修复、真眉毛与 5 秒顺滑眨眼动画及细节精修（[#4](https://github.com/yyyyolo7a79-sketch/jiqi-cat-IE-skin/pull/4)）
+
+## 🔗 社区联动与友情链接
+
+- [**AI-Girls-DeskKit**](https://github.com/JuryBu/AI-Girls-DeskKit)（by [@JuryBu](https://github.com/JuryBu)）— 纯非商业开源 AI 娘 Windows 零遮挡桌搭套装，包含自绘 Gemini 猫娘与 GPT 白龙娘动态鼠标光标、微软拼音动态输入法挂件与一键换装脚本，欢迎喜欢 AI 娘桌搭的朋友去逛逛！
+
+## 📄 开源协议与版权声明
+
+本项目采用**代码与美术素材分层授权**，详见 [`LICENSE`](LICENSE) 与 [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md)：
+
+- **自研源码与构建脚本（MIT）**：`sogou/src/`、`qq/src/`、`baidu/src/`、`microsoft-pinyin/`、`wetype/` 等脚本与程序源码按 [MIT License](LICENSE) 开源，欢迎社区自由参考与复用。
+- **上游衍生组件**：`weasel/` 基于 Rime Weasel 0.18.0，继续遵循 **GNU GPL v3**（[`weasel/LICENSE.txt`](weasel/LICENSE.txt)）；`fcitx5/patch/` 沿用上游 Fcitx5 对应许可。
+- **角色原设致谢与猫条素材（非商业同人共享，不含于 MIT）**：Gemini 猫娘角色原设归属于 B 站同人画师 **ZipZipPipe（胖次狐）**（[B站主页](https://space.bilibili.com/4168597)）；本仓基础猫条底图来源于社区流传的该角色长条猫二创梗图，其余拆件、动画帧与成品皮肤均仅作**免费、非商业个人使用与社区联动分享**，严禁商用倒卖。如原设画师或权利人有任何署名或调整诉求，请通过 Issues 联系，我们会第一时间配合处理。
 
 ## ⭐ Star 趋势
 
